@@ -1,41 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T19:28:17.614Z",
+  "generatedAt": "2026-12-03T00:38:46.181Z",
   "period": {
-    "from": "2026-11-30T11:46:21.542Z",
-    "to": "2026-12-01T19:28:17.614Z",
+    "from": "2026-12-01T19:28:17.614Z",
+    "to": "2026-12-03T00:38:46.181Z",
     "baseRef": "HEAD"
   },
   "summary": {
-    "newFilings": 0,
+    "newFilings": 1,
     "metricChanges": 0,
     "companyStatusChanges": 0,
     "companyAnalysisRefreshes": 0,
-    "newIntelligence": 10,
+    "newIntelligence": 3,
     "intelligenceAnalysisRefreshes": 0,
-    "totalChanges": 10
+    "totalChanges": 4
   },
   "affected": {
     "stages": {
-      "design": 10,
-      "memory": 9,
-      "packaging": 9,
-      "ai-infrastructure": 10,
-      "models-platforms": 6,
-      "equipment-materials": 2,
-      "ai-applications": 1
+      "ai-applications": 3,
+      "design": 3,
+      "memory": 3,
+      "packaging": 3,
+      "ai-infrastructure": 3,
+      "equipment-materials": 1
     },
     "topics": {
-      "AI 算力与芯片": 9,
-      "数据中心与电力": 5,
-      "模型与平台": 8,
-      "半导体制造": 2,
-      "企业应用与生产力": 6,
-      "资本市场与金融稳定": 1
+      "AI 算力与芯片": 3,
+      "半导体制造": 1,
+      "企业应用与生产力": 3,
+      "资本市场与金融稳定": 1,
+      "数据中心与电力": 1
     }
   },
   "companies": {
-    "filings": [],
+    "filings": [
+      {
+        "company": "salesforce",
+        "stage": "ai-applications",
+        "form": "8-K",
+        "filedAt": "2026-12-02",
+        "reportDate": "2026-12-02",
+        "accessionNumber": "0001108524-26-000258",
+        "title": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm"
+      }
+    ],
     "metrics": [],
     "statuses": [],
     "analysis": []
@@ -43,167 +52,67 @@
   "intelligence": {
     "new": [
       {
-        "id": "nvidia-blog-2e82fccf90ea",
-        "publishedAt": "2026-12-01T18:00:22.000Z",
+        "id": "nvidia-blog-bf6d309d265a",
+        "publishedAt": "2026-12-02T01:19:00.000Z",
         "source": "NVIDIA 官方博客",
         "sourceType": "公司观点",
-        "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-        "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and operational tools they already use. In ad",
+        "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+        "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually build physical things inside the physical world to power it,” Lebaredian ",
         "topics": [
           "AI 算力与芯片",
-          "数据中心与电力",
-          "模型与平台"
+          "半导体制造",
+          "企业应用与生产力"
         ],
         "relatedCompanies": [
-          "nvidia",
-          "amazon",
-          "salesforce"
+          "nvidia"
         ],
         "relatedStages": [
           "design",
           "memory",
           "packaging",
           "ai-infrastructure",
-          "models-platforms"
+          "equipment-materials"
         ],
         "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
       },
       {
-        "id": "aws-blog-4fe4c18a1f64",
-        "publishedAt": "2026-12-01T17:52:24.000Z",
-        "source": "AWS 官方博客",
+        "id": "nvidia-blog-5633b5e86b83",
+        "publishedAt": "2026-12-01T23:13:57.000Z",
+        "source": "NVIDIA 官方博客",
         "sourceType": "公司观点",
-        "title": "AWS builds for more ambitious agents",
-        "summary": "At re:Invent, AWS announced Amazon Ergo, a new frontier open weight model available on Amazon Bedrock, and AWS Greenlight, which helps customers define and enforce what agents can do. New model, infrastructure, and governance capabilities help customers put agents to work at scale. A significant change in how we use AI is the move from asking questions to assigning tasks. Rather than asking AI how to fix a problem in",
+        "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+        "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and thinks and acts towards a goal. It’s just incredible.” That ra",
         "topics": [
           "AI 算力与芯片",
-          "半导体制造",
-          "数据中心与电力",
-          "模型与平台",
           "企业应用与生产力",
           "资本市场与金融稳定"
         ],
         "relatedCompanies": [
           "nvidia",
           "microsoft",
-          "amazon"
+          "synopsys"
         ],
         "relatedStages": [
           "design",
           "memory",
           "packaging",
           "ai-infrastructure",
-          "equipment-materials"
+          "ai-applications"
         ],
         "analysisStatus": "error",
-        "sourceUrl": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+        "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
       },
       {
-        "id": "nvidia-blog-0c87a819f543",
-        "publishedAt": "2026-12-01T10:00:52.000Z",
+        "id": "nvidia-blog-911b0a352e69",
+        "publishedAt": "2026-12-01T22:12:59.000Z",
         "source": "NVIDIA 官方博客",
         "sourceType": "公司观点",
-        "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-        "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets and sample applications to help developers build and ",
-        "topics": [
-          "AI 算力与芯片"
-        ],
-        "relatedCompanies": [
-          "nvidia"
-        ],
-        "relatedStages": [
-          "design",
-          "memory",
-          "packaging",
-          "ai-infrastructure"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
-      },
-      {
-        "id": "nvidia-blog-b2d05ee9dd69",
-        "publishedAt": "2026-12-01T10:00:47.000Z",
-        "source": "NVIDIA 官方博客",
-        "sourceType": "公司观点",
-        "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-        "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and orbital environments. It includes agent sk",
-        "topics": [
-          "AI 算力与芯片",
-          "模型与平台"
-        ],
-        "relatedCompanies": [
-          "nvidia",
-          "amazon"
-        ],
-        "relatedStages": [
-          "design",
-          "memory",
-          "packaging",
-          "ai-infrastructure",
-          "models-platforms"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
-      },
-      {
-        "id": "nvidia-blog-16dab2deb50e",
-        "publishedAt": "2026-12-01T10:00:31.000Z",
-        "source": "NVIDIA 官方博客",
-        "sourceType": "公司观点",
-        "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-        "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed with Pacific Fusion , Inertia Enterprises , Lawrence",
-        "topics": [
-          "AI 算力与芯片"
-        ],
-        "relatedCompanies": [
-          "nvidia"
-        ],
-        "relatedStages": [
-          "design",
-          "memory",
-          "packaging",
-          "ai-infrastructure"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
-      },
-      {
-        "id": "nvidia-blog-ff35a7aa8d8a",
-        "publishedAt": "2026-12-01T10:00:26.000Z",
-        "source": "NVIDIA 官方博客",
-        "sourceType": "公司观点",
-        "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-        "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone having a stroke, reachi",
-        "topics": [
-          "AI 算力与芯片",
-          "模型与平台",
-          "企业应用与生产力"
-        ],
-        "relatedCompanies": [
-          "nvidia"
-        ],
-        "relatedStages": [
-          "design",
-          "memory",
-          "packaging",
-          "ai-infrastructure",
-          "models-platforms"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
-      },
-      {
-        "id": "nvidia-blog-1dbc30a1f356",
-        "publishedAt": "2026-12-01T10:00:08.000Z",
-        "source": "NVIDIA 官方博客",
-        "sourceType": "公司观点",
-        "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-        "summary": "Robots are expanding what American workers can accomplish , with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI , combining the NVIDIA IGX Thor industrial-grade edge AI platform with safety software and system ",
+        "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+        "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy , a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in the Ronald Reagan Building’s amphitheater. He announc",
         "topics": [
           "AI 算力与芯片",
           "数据中心与电力",
-          "模型与平台",
           "企业应用与生产力"
         ],
         "relatedCompanies": [
@@ -214,91 +123,10 @@
           "memory",
           "packaging",
           "ai-infrastructure",
-          "models-platforms"
+          "ai-applications"
         ],
         "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
-      },
-      {
-        "id": "nvidia-blog-21d0a515c8da",
-        "publishedAt": "2026-12-01T10:00:05.000Z",
-        "source": "NVIDIA 官方博客",
-        "sourceType": "公司观点",
-        "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-        "summary": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, construction, engineering and ",
-        "topics": [
-          "AI 算力与芯片",
-          "半导体制造",
-          "数据中心与电力",
-          "模型与平台",
-          "企业应用与生产力"
-        ],
-        "relatedCompanies": [
-          "nvidia",
-          "tsmc",
-          "micron",
-          "synopsys",
-          "cadence"
-        ],
-        "relatedStages": [
-          "design",
-          "memory",
-          "packaging",
-          "ai-infrastructure",
-          "equipment-materials"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/"
-      },
-      {
-        "id": "nvidia-blog-8a04cca33c23",
-        "publishedAt": "2026-12-01T10:00:02.000Z",
-        "source": "NVIDIA 官方博客",
-        "sourceType": "公司观点",
-        "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-        "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has shown. It’s expected th",
-        "topics": [
-          "AI 算力与芯片",
-          "模型与平台",
-          "企业应用与生产力"
-        ],
-        "relatedCompanies": [
-          "nvidia"
-        ],
-        "relatedStages": [
-          "design",
-          "memory",
-          "packaging",
-          "ai-infrastructure",
-          "models-platforms"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/"
-      },
-      {
-        "id": "nvidia-blog-65ca7885f629",
-        "publishedAt": "2026-12-01T10:00:02.000Z",
-        "source": "NVIDIA 官方博客",
-        "sourceType": "公司观点",
-        "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-        "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark , DGX Spark and DGX Station — lets companies run open models safely and economically, fine-",
-        "topics": [
-          "数据中心与电力",
-          "模型与平台",
-          "企业应用与生产力"
-        ],
-        "relatedCompanies": [
-          "nvidia",
-          "servicenow"
-        ],
-        "relatedStages": [
-          "ai-infrastructure",
-          "models-platforms",
-          "ai-applications",
-          "design"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+        "sourceUrl": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
       }
     ],
     "analysisRefreshed": []

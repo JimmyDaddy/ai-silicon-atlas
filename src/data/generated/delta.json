@@ -1,35 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T00:38:46.181Z",
+  "generatedAt": "2026-12-04T03:17:54.005Z",
   "period": {
-    "from": "2026-12-01T19:28:17.614Z",
-    "to": "2026-12-03T00:38:46.181Z",
+    "from": "2026-12-03T00:38:46.181Z",
+    "to": "2026-12-04T03:17:54.005Z",
     "baseRef": "HEAD"
   },
   "summary": {
     "newFilings": 1,
-    "metricChanges": 0,
+    "metricChanges": 5,
     "companyStatusChanges": 0,
     "companyAnalysisRefreshes": 0,
-    "newIntelligence": 3,
+    "newIntelligence": 4,
     "intelligenceAnalysisRefreshes": 0,
-    "totalChanges": 4
+    "totalChanges": 10
   },
   "affected": {
     "stages": {
-      "ai-applications": 3,
-      "design": 3,
-      "memory": 3,
-      "packaging": 3,
-      "ai-infrastructure": 3,
-      "equipment-materials": 1
+      "ai-applications": 7,
+      "design": 4,
+      "memory": 4,
+      "packaging": 4,
+      "ai-infrastructure": 4,
+      "equipment-materials": 1,
+      "models-platforms": 1
     },
     "topics": {
-      "AI 算力与芯片": 3,
+      "AI 算力与芯片": 4,
+      "数据中心与电力": 3,
+      "企业应用与生产力": 1,
       "半导体制造": 1,
-      "企业应用与生产力": 3,
-      "资本市场与金融稳定": 1,
-      "数据中心与电力": 1
+      "模型与平台": 2
     }
   },
   "companies": {
@@ -37,31 +38,96 @@
       {
         "company": "salesforce",
         "stage": "ai-applications",
-        "form": "8-K",
-        "filedAt": "2026-12-02",
-        "reportDate": "2026-12-02",
-        "accessionNumber": "0001108524-26-000258",
-        "title": "8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm"
+        "form": "10-Q",
+        "filedAt": "2026-12-03",
+        "reportDate": "2026-10-31",
+        "accessionNumber": "0001108524-26-000260",
+        "title": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
       }
     ],
-    "metrics": [],
+    "metrics": [
+      {
+        "company": "salesforce",
+        "stage": "ai-applications",
+        "metric": "revenue",
+        "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+        "value": 11630000000,
+        "previousValue": 11345000000,
+        "changePercent": 2.51,
+        "unit": "USD",
+        "periodEnd": "2026-10-31",
+        "previousPeriodEnd": "2026-07-31",
+        "sourceForm": "10-Q"
+      },
+      {
+        "company": "salesforce",
+        "stage": "ai-applications",
+        "metric": "netIncome",
+        "label": "Net Income (Loss) Attributable to Parent",
+        "value": 2034000000,
+        "previousValue": 3526000000,
+        "changePercent": -42.31,
+        "unit": "USD",
+        "periodEnd": "2026-10-31",
+        "previousPeriodEnd": "2026-07-31",
+        "sourceForm": "10-Q"
+      },
+      {
+        "company": "salesforce",
+        "stage": "ai-applications",
+        "metric": "assets",
+        "label": "Assets",
+        "value": 110706000000,
+        "previousValue": 109620000000,
+        "changePercent": 0.99,
+        "unit": "USD",
+        "periodEnd": "2026-10-31",
+        "previousPeriodEnd": "2026-07-31",
+        "sourceForm": "10-Q"
+      },
+      {
+        "company": "salesforce",
+        "stage": "ai-applications",
+        "metric": "cash",
+        "label": "Cash and Cash Equivalents, at Carrying Value",
+        "value": 6624000000,
+        "previousValue": 8310000000,
+        "changePercent": -20.29,
+        "unit": "USD",
+        "periodEnd": "2026-10-31",
+        "previousPeriodEnd": "2026-07-31",
+        "sourceForm": "10-Q"
+      },
+      {
+        "company": "salesforce",
+        "stage": "ai-applications",
+        "metric": "capex",
+        "label": "Payments to Acquire Property, Plant, and Equipment",
+        "value": 168000000,
+        "previousValue": 171000000,
+        "changePercent": -1.75,
+        "unit": "USD",
+        "periodEnd": "2026-10-31",
+        "previousPeriodEnd": "2026-07-31",
+        "sourceForm": "10-Q"
+      }
+    ],
     "statuses": [],
     "analysis": []
   },
   "intelligence": {
     "new": [
       {
-        "id": "nvidia-blog-bf6d309d265a",
-        "publishedAt": "2026-12-02T01:19:00.000Z",
+        "id": "nvidia-blog-c42ad53669c7",
+        "publishedAt": "2026-12-03T23:53:06.000Z",
         "source": "NVIDIA 官方博客",
         "sourceType": "公司观点",
-        "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-        "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually build physical things inside the physical world to power it,” Lebaredian ",
+        "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+        "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server f",
         "topics": [
           "AI 算力与芯片",
-          "半导体制造",
-          "企业应用与生产力"
+          "数据中心与电力"
         ],
         "relatedCompanies": [
           "nvidia"
@@ -70,46 +136,18 @@
           "design",
           "memory",
           "packaging",
-          "ai-infrastructure",
-          "equipment-materials"
+          "ai-infrastructure"
         ],
         "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+        "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
       },
       {
-        "id": "nvidia-blog-5633b5e86b83",
-        "publishedAt": "2026-12-01T23:13:57.000Z",
+        "id": "nvidia-blog-28e8020381b2",
+        "publishedAt": "2026-12-03T23:41:53.000Z",
         "source": "NVIDIA 官方博客",
         "sourceType": "公司观点",
-        "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-        "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and thinks and acts towards a goal. It’s just incredible.” That ra",
-        "topics": [
-          "AI 算力与芯片",
-          "企业应用与生产力",
-          "资本市场与金融稳定"
-        ],
-        "relatedCompanies": [
-          "nvidia",
-          "microsoft",
-          "synopsys"
-        ],
-        "relatedStages": [
-          "design",
-          "memory",
-          "packaging",
-          "ai-infrastructure",
-          "ai-applications"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
-      },
-      {
-        "id": "nvidia-blog-911b0a352e69",
-        "publishedAt": "2026-12-01T22:12:59.000Z",
-        "source": "NVIDIA 官方博客",
-        "sourceType": "公司观点",
-        "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-        "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy , a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in the Ronald Reagan Building’s amphitheater. He announc",
+        "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+        "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is available. Barkley and Vladimir Troy, vice president of SI infrastructure at NVIDIA, laid out h",
         "topics": [
           "AI 算力与芯片",
           "数据中心与电力",
@@ -126,7 +164,57 @@
           "ai-applications"
         ],
         "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+        "sourceUrl": "https://blogs.nvidia.com/blog/grid-data-centers/"
+      },
+      {
+        "id": "nvidia-blog-965a332eb5ef",
+        "publishedAt": "2026-12-03T17:43:50.000Z",
+        "source": "NVIDIA 官方博客",
+        "sourceType": "公司观点",
+        "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+        "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, materials science and physics. “The go",
+        "topics": [
+          "AI 算力与芯片",
+          "半导体制造",
+          "数据中心与电力",
+          "模型与平台"
+        ],
+        "relatedCompanies": [
+          "nvidia"
+        ],
+        "relatedStages": [
+          "design",
+          "memory",
+          "packaging",
+          "ai-infrastructure",
+          "equipment-materials"
+        ],
+        "analysisStatus": "error",
+        "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/"
+      },
+      {
+        "id": "nvidia-blog-2823d63cdd31",
+        "publishedAt": "2026-12-03T16:00:33.000Z",
+        "source": "NVIDIA 官方博客",
+        "sourceType": "公司观点",
+        "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+        "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare i",
+        "topics": [
+          "AI 算力与芯片",
+          "模型与平台"
+        ],
+        "relatedCompanies": [
+          "nvidia"
+        ],
+        "relatedStages": [
+          "design",
+          "memory",
+          "packaging",
+          "ai-infrastructure",
+          "models-platforms"
+        ],
+        "analysisStatus": "error",
+        "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
       }
     ],
     "analysisRefreshed": []

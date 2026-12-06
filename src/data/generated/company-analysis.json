@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T10:52:19.987Z",
+  "generatedAt": "2026-12-06T10:30:36.738Z",
   "provider": "github-models",
   "model": "openai/gpt-4.1-mini",
   "promptVersion": "company-synthesis-v2",
@@ -26,7 +26,7 @@
       "generatedAt": null,
       "model": null,
       "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "lastAttemptAt": "2026-12-05T10:52:43.058Z"
+      "lastAttemptAt": "2026-12-06T10:30:59.814Z"
     },
     "nvidia": {
       "status": "error",
@@ -34,7 +34,7 @@
       "generatedAt": null,
       "model": null,
       "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "lastAttemptAt": "2026-12-05T10:52:47.739Z"
+      "lastAttemptAt": "2026-12-06T10:31:04.493Z"
     },
     "amd": {
       "status": "error",
@@ -42,7 +42,7 @@
       "generatedAt": null,
       "model": null,
       "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "lastAttemptAt": "2026-12-05T10:52:57.110Z"
+      "lastAttemptAt": "2026-12-06T10:31:13.899Z"
     },
     "broadcom": {
       "status": "pending",
@@ -92,7 +92,7 @@
       "generatedAt": null,
       "model": null,
       "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "lastAttemptAt": "2026-12-05T10:52:33.642Z"
+      "lastAttemptAt": "2026-12-06T10:30:50.454Z"
     },
     "samsung-electronics": {
       "status": "unavailable",
@@ -184,7 +184,7 @@
       "generatedAt": null,
       "model": null,
       "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "lastAttemptAt": "2026-12-05T10:52:38.384Z"
+      "lastAttemptAt": "2026-12-06T10:30:55.132Z"
     },
     "amazon": {
       "status": "error",
@@ -192,7 +192,7 @@
       "generatedAt": null,
       "model": null,
       "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "lastAttemptAt": "2026-12-05T10:52:24.233Z"
+      "lastAttemptAt": "2026-12-06T10:30:41.027Z"
     },
     "meta-platforms": {
       "status": "error",
@@ -200,7 +200,7 @@
       "generatedAt": null,
       "model": null,
       "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "lastAttemptAt": "2026-12-05T10:52:52.434Z"
+      "lastAttemptAt": "2026-12-06T10:31:09.191Z"
     },
     "palantir": {
       "status": "pending",
@@ -222,7 +222,7 @@
       "generatedAt": null,
       "model": null,
       "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-      "lastAttemptAt": "2026-12-05T10:52:28.937Z"
+      "lastAttemptAt": "2026-12-06T10:30:45.740Z"
     },
     "servicenow": {
       "status": "pending",

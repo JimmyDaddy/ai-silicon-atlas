@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T11:42:56.536Z",
+  "generatedAt": "2026-12-08T13:22:35.011Z",
   "provider": "github-models",
   "model": "openai/gpt-4.1-mini",
   "promptVersion": "authority-news-synthesis-v1",
@@ -15,10 +15,10 @@
       "homepage": "https://www.bis.org/",
       "priority": 100,
       "status": "error",
-      "checkedAt": "2026-12-07T11:42:56.536Z",
+      "checkedAt": "2026-12-08T13:22:35.011Z",
       "itemCount": 0,
       "matchedCount": 0,
-      "error": "HTTP 404"
+      "error": "fetch failed"
     },
     {
       "id": "ecb",
@@ -28,7 +28,7 @@
       "homepage": "https://www.ecb.europa.eu/",
       "priority": 96,
       "status": "ok",
-      "checkedAt": "2026-12-07T11:42:56.536Z",
+      "checkedAt": "2026-12-08T13:22:35.011Z",
       "itemCount": 15,
       "matchedCount": 1
     },
@@ -40,7 +40,7 @@
       "homepage": "https://www.federalreserve.gov/econres.htm",
       "priority": 95,
       "status": "ok",
-      "checkedAt": "2026-12-07T11:42:56.536Z",
+      "checkedAt": "2026-12-08T13:22:35.011Z",
       "itemCount": 15,
       "matchedCount": 2
     },
@@ -52,7 +52,7 @@
       "homepage": "https://www.federalreserve.gov/econres/notes/feds-notes/default.htm",
       "priority": 94,
       "status": "ok",
-      "checkedAt": "2026-12-07T11:42:56.536Z",
+      "checkedAt": "2026-12-08T13:22:35.011Z",
       "itemCount": 15,
       "matchedCount": 3
     },
@@ -64,7 +64,7 @@
       "homepage": "https://www.nist.gov/artificial-intelligence",
       "priority": 92,
       "status": "ok",
-      "checkedAt": "2026-12-07T11:42:56.536Z",
+      "checkedAt": "2026-12-08T13:22:35.011Z",
       "itemCount": 30,
       "matchedCount": 5
     },
@@ -76,9 +76,9 @@
       "homepage": "https://blogs.nvidia.com/",
       "priority": 86,
       "status": "ok",
-      "checkedAt": "2026-12-07T11:42:56.536Z",
+      "checkedAt": "2026-12-08T13:22:35.011Z",
       "itemCount": 18,
-      "matchedCount": 15
+      "matchedCount": 16
     },
     {
       "id": "microsoft-blog",
@@ -88,9 +88,9 @@
       "homepage": "https://blogs.microsoft.com/",
       "priority": 84,
       "status": "ok",
-      "checkedAt": "2026-12-07T11:42:56.536Z",
+      "checkedAt": "2026-12-08T13:22:35.011Z",
       "itemCount": 10,
-      "matchedCount": 6
+      "matchedCount": 7
     },
     {
       "id": "aws-blog",
@@ -100,7 +100,7 @@
       "homepage": "https://aws.amazon.com/blogs/aws/",
       "priority": 82,
       "status": "ok",
-      "checkedAt": "2026-12-07T11:42:56.536Z",
+      "checkedAt": "2026-12-08T13:22:35.011Z",
       "itemCount": 20,
       "matchedCount": 7
     },
@@ -112,13 +112,144 @@
       "homepage": "https://newsroom.intel.com/",
       "priority": 80,
       "status": "error",
-      "checkedAt": "2026-12-07T11:42:56.536Z",
+      "checkedAt": "2026-12-08T13:22:35.011Z",
       "itemCount": 0,
       "matchedCount": 0,
       "error": "HTTP 404"
     }
   ],
   "articles": [
+    {
+      "id": "microsoft-blog-926ef7e1e573",
+      "sourceId": "microsoft-blog",
+      "sourceName": "Microsoft 官方博客",
+      "sourceType": "公司观点",
+      "sourceHomepage": "https://blogs.microsoft.com/",
+      "sourcePriority": 84,
+      "title": "AI safety can’t wait We need bold action now to protect the public",
+      "titleZh": null,
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "publishedAt": "2026-12-08T12:00:02.000Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
+      "topics": [
+        "AI 算力与芯片",
+        "半导体制造",
+        "数据中心与电力",
+        "模型与平台",
+        "资本市场与金融稳定",
+        "供应链与地缘政策"
+      ],
+      "relatedCompanies": [
+        "microsoft",
+        "amazon"
+      ],
+      "relatedStages": [
+        "design",
+        "memory",
+        "packaging",
+        "ai-infrastructure",
+        "equipment-materials"
+      ],
+      "entities": [
+        "Microsoft 官方博客"
+      ],
+      "excerpt": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From healthcare to education, to science and citizen serv",
+      "editorialSummary": null,
+      "analysis": {
+        "status": "error",
+        "inputHash": "9adde4b6f4e82b3b9ddf612a11624da702448f428ac15222c6e5a7fb1aff2e1e",
+        "generatedAt": null,
+        "model": null,
+        "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
+        "lastAttemptAt": "2026-12-08T13:22:50.667Z"
+      }
+    },
+    {
+      "id": "nvidia-blog-9dc88386aad0",
+      "sourceId": "nvidia-blog",
+      "sourceName": "NVIDIA 官方博客",
+      "sourceType": "公司观点",
+      "sourceHomepage": "https://blogs.nvidia.com/",
+      "sourcePriority": 86,
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "titleZh": null,
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "publishedAt": "2026-12-07T23:05:46.000Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
+      "topics": [
+        "AI 算力与芯片",
+        "半导体制造",
+        "企业应用与生产力",
+        "供应链与地缘政策"
+      ],
+      "relatedCompanies": [
+        "nvidia",
+        "micron"
+      ],
+      "relatedStages": [
+        "design",
+        "memory",
+        "packaging",
+        "ai-infrastructure",
+        "equipment-materials"
+      ],
+      "entities": [
+        "NVIDIA 官方博客"
+      ],
+      "excerpt": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But all of that still requires what every prior step forward in th",
+      "editorialSummary": null,
+      "analysis": {
+        "status": "error",
+        "inputHash": "c20361510a012cbfc6ae058cb500a7a58c135d1ff1b347be6c35e91a20c5e0db",
+        "generatedAt": null,
+        "model": null,
+        "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
+        "lastAttemptAt": "2026-12-08T13:22:56.120Z"
+      }
+    },
+    {
+      "id": "nvidia-blog-f54128ca3bfc",
+      "sourceId": "nvidia-blog",
+      "sourceName": "NVIDIA 官方博客",
+      "sourceType": "公司观点",
+      "sourceHomepage": "https://blogs.nvidia.com/",
+      "sourcePriority": 86,
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "titleZh": null,
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "publishedAt": "2026-12-07T22:09:17.000Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
+      "topics": [
+        "AI 算力与芯片",
+        "半导体制造",
+        "模型与平台",
+        "资本市场与金融稳定"
+      ],
+      "relatedCompanies": [
+        "nvidia",
+        "amazon"
+      ],
+      "relatedStages": [
+        "design",
+        "memory",
+        "packaging",
+        "ai-infrastructure",
+        "equipment-materials"
+      ],
+      "entities": [
+        "NVIDIA 官方博客"
+      ],
+      "excerpt": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta and Paris. NVIDIA is hosting events showcasing new models and tools ",
+      "editorialSummary": null,
+      "analysis": {
+        "status": "error",
+        "inputHash": "0e6f6e62715f3f3c3cc639231d0869df72c3337028c0036aa954f8d16a078285",
+        "generatedAt": null,
+        "model": null,
+        "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
+        "lastAttemptAt": "2026-12-08T13:23:01.570Z"
+      }
+    },
     {
       "id": "ecb-056bd101c536",
       "sourceId": "ecb",
@@ -130,7 +261,7 @@
       "titleZh": null,
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
       "publishedAt": "2026-12-04T08:15:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "模型与平台"
       ],
@@ -147,7 +278,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:02.489Z"
+        "lastAttemptAt": "2026-12-08T13:23:07.046Z"
       }
     },
     {
@@ -161,7 +292,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "publishedAt": "2026-12-03T23:53:06.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "数据中心与电力"
@@ -186,7 +317,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:07.626Z"
+        "lastAttemptAt": "2026-12-08T13:23:12.482Z"
       }
     },
     {
@@ -200,7 +331,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
       "publishedAt": "2026-12-03T23:41:53.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "数据中心与电力",
@@ -227,7 +358,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:12.852Z"
+        "lastAttemptAt": "2026-12-08T13:23:17.931Z"
       }
     },
     {
@@ -241,7 +372,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
       "publishedAt": "2026-12-03T17:43:50.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "半导体制造",
@@ -269,7 +400,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:17.993Z"
+        "lastAttemptAt": "2026-12-08T13:23:23.369Z"
       }
     },
     {
@@ -283,7 +414,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "publishedAt": "2026-12-03T16:00:33.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "模型与平台"
@@ -309,7 +440,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:23.149Z"
+        "lastAttemptAt": "2026-12-08T13:23:28.802Z"
       }
     },
     {
@@ -323,7 +454,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
       "publishedAt": "2026-12-02T01:19:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "半导体制造",
@@ -350,7 +481,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:28.288Z"
+        "lastAttemptAt": "2026-12-08T13:23:34.254Z"
       }
     },
     {
@@ -364,7 +495,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
       "publishedAt": "2026-12-01T23:13:57.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "企业应用与生产力",
@@ -393,7 +524,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:33.430Z"
+        "lastAttemptAt": "2026-12-08T13:23:39.718Z"
       }
     },
     {
@@ -407,7 +538,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
       "publishedAt": "2026-12-01T22:12:59.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "数据中心与电力",
@@ -434,7 +565,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:38.608Z"
+        "lastAttemptAt": "2026-12-08T13:23:45.180Z"
       }
     },
     {
@@ -448,7 +579,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
       "publishedAt": "2026-12-01T18:00:22.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "数据中心与电力",
@@ -477,7 +608,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:43.806Z"
+        "lastAttemptAt": "2026-12-08T13:23:50.614Z"
       }
     },
     {
@@ -491,7 +622,7 @@
       "titleZh": null,
       "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
       "publishedAt": "2026-12-01T17:52:24.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "半导体制造",
@@ -523,7 +654,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:48.947Z"
+        "lastAttemptAt": "2026-12-08T13:23:56.044Z"
       }
     },
     {
@@ -537,7 +668,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
       "publishedAt": "2026-12-01T10:00:52.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片"
       ],
@@ -561,7 +692,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:54.102Z"
+        "lastAttemptAt": "2026-12-08T13:24:01.516Z"
       }
     },
     {
@@ -575,7 +706,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "publishedAt": "2026-12-01T10:00:47.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "模型与平台"
@@ -602,7 +733,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:43:59.421Z"
+        "lastAttemptAt": "2026-12-08T13:24:07.132Z"
       }
     },
     {
@@ -616,7 +747,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
       "publishedAt": "2026-12-01T10:00:31.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片"
       ],
@@ -640,7 +771,7 @@
         "generatedAt": null,
         "model": null,
         "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:44:04.571Z"
+        "lastAttemptAt": "2026-12-08T13:24:12.586Z"
       }
     },
     {
@@ -654,7 +785,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
       "publishedAt": "2026-12-01T10:00:26.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "模型与平台",
@@ -676,12 +807,11 @@
       "excerpt": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone having a stroke, reachi",
       "editorialSummary": null,
       "analysis": {
-        "status": "error",
+        "status": "pending",
         "inputHash": "0863246390e9ddc1e6353781f5a2661cc1daa0c02969f78b96539691352f710c",
         "generatedAt": null,
         "model": null,
-        "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:44:09.720Z"
+        "reason": "Waiting for the next AI news batch"
       }
     },
     {
@@ -695,7 +825,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
       "publishedAt": "2026-12-01T10:00:08.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "数据中心与电力",
@@ -718,12 +848,11 @@
       "excerpt": "Robots are expanding what American workers can accomplish , with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI , combining the NVIDIA IGX Thor industrial-grade edge AI platform with safety software and system ",
       "editorialSummary": null,
       "analysis": {
-        "status": "error",
+        "status": "pending",
         "inputHash": "01562c54a05fdf99e3e6069088a48aed26e347d01eabc3e206f0b354a413948e",
         "generatedAt": null,
         "model": null,
-        "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:44:14.874Z"
+        "reason": "Waiting for the next AI news batch"
       }
     },
     {
@@ -737,7 +866,7 @@
       "titleZh": null,
       "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
       "publishedAt": "2026-12-01T10:00:05.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "半导体制造",
@@ -765,49 +894,8 @@
       "excerpt": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, construction, engineering and ",
       "editorialSummary": null,
       "analysis": {
-        "status": "error",
-        "inputHash": "2a8adc55a09dd19c2c078b9d04dee0053d4c5ebf283821d569159a96899b6468",
-        "generatedAt": null,
-        "model": null,
-        "reason": "Unexpected token 'O', \"OK\r\n\" is not valid JSON",
-        "lastAttemptAt": "2026-12-07T11:44:20.019Z"
-      }
-    },
-    {
-      "id": "nvidia-blog-8a04cca33c23",
-      "sourceId": "nvidia-blog",
-      "sourceName": "NVIDIA 官方博客",
-      "sourceType": "公司观点",
-      "sourceHomepage": "https://blogs.nvidia.com/",
-      "sourcePriority": 86,
-      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "titleZh": null,
-      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-      "publishedAt": "2026-12-01T10:00:02.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
-      "topics": [
-        "AI 算力与芯片",
-        "模型与平台",
-        "企业应用与生产力"
-      ],
-      "relatedCompanies": [
-        "nvidia"
-      ],
-      "relatedStages": [
-        "design",
-        "memory",
-        "packaging",
-        "ai-infrastructure",
-        "models-platforms"
-      ],
-      "entities": [
-        "NVIDIA 官方博客"
-      ],
-      "excerpt": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has shown. It’s expected th",
-      "editorialSummary": null,
-      "analysis": {
         "status": "pending",
-        "inputHash": "780a7c3e567ad7b97feee5f3684332dc90ba564bfd2354c086d410e45bed0832",
+        "inputHash": "2a8adc55a09dd19c2c078b9d04dee0053d4c5ebf283821d569159a96899b6468",
         "generatedAt": null,
         "model": null,
         "reason": "Waiting for the next AI news batch"
@@ -824,7 +912,7 @@
       "titleZh": null,
       "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
       "publishedAt": "2026-11-24T15:39:59.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "数据中心与电力",
@@ -864,7 +952,7 @@
       "titleZh": null,
       "url": "https://www.federalreserve.gov/econres/notes/feds-notes/when-productivity-booms-do-interest-rates-rise-20261120.html",
       "publishedAt": "2026-11-20T19:30:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "企业应用与生产力"
       ],
@@ -896,7 +984,7 @@
       "titleZh": null,
       "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
       "publishedAt": "2026-11-18T19:39:07.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "数据中心与电力",
@@ -937,7 +1025,7 @@
       "titleZh": null,
       "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
       "publishedAt": "2026-11-17T18:36:03.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "半导体制造",
@@ -979,7 +1067,7 @@
       "titleZh": null,
       "url": "https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/",
       "publishedAt": "2026-11-17T17:06:43.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "模型与平台"
       ],
@@ -1013,7 +1101,7 @@
       "titleZh": null,
       "url": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
       "publishedAt": "2026-11-12T17:00:03.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "模型与平台",
         "企业应用与生产力"
@@ -1051,7 +1139,7 @@
       "titleZh": null,
       "url": "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/",
       "publishedAt": "2026-11-12T16:00:02.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "企业应用与生产力"
       ],
@@ -1069,7 +1157,7 @@
       "editorialSummary": null,
       "analysis": {
         "status": "pending",
-        "inputHash": "3452036f37a805f1638adb526834db6cba564fe4f03ad00208c5ed80e3f7dba0",
+        "inputHash": "5a8816a4fe18eb3c94bf4423438bbbab54c496648c6c3846ed2a463bb760d251",
         "generatedAt": null,
         "model": null,
         "reason": "Waiting for the next AI news batch"
@@ -1086,7 +1174,7 @@
       "titleZh": null,
       "url": "https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm",
       "publishedAt": "2026-11-12T15:20:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "数据中心与电力",
@@ -1125,7 +1213,7 @@
       "titleZh": null,
       "url": "https://www.federalreserve.gov/econres/notes/feds-notes/u-s-private-credit-vehicles-institutional-structure-and-aggregate-balance-sheets-20261109.html",
       "publishedAt": "2026-11-09T17:30:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "资本市场与金融稳定"
       ],
@@ -1158,7 +1246,7 @@
       "titleZh": null,
       "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/",
       "publishedAt": "2026-11-02T16:45:48.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "模型与平台",
@@ -1199,7 +1287,7 @@
       "titleZh": null,
       "url": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/",
       "publishedAt": "2026-10-28T16:51:35.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "半导体制造",
         "企业应用与生产力"
@@ -1238,7 +1326,7 @@
       "titleZh": null,
       "url": "https://blogs.microsoft.com/blog/2026/10/27/the-platform-approach-to-becoming-frontier/",
       "publishedAt": "2026-10-27T16:01:38.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "半导体制造",
         "模型与平台",
@@ -1279,7 +1367,7 @@
       "titleZh": null,
       "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-polly-generative-engine-torchneuron-for-trainium-and-more-october-26-2026/",
       "publishedAt": "2026-10-26T15:02:24.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "模型与平台"
@@ -1318,7 +1406,7 @@
       "titleZh": null,
       "url": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available/",
       "publishedAt": "2026-10-22T20:33:10.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "模型与平台"
       ],
@@ -1354,7 +1442,7 @@
       "titleZh": null,
       "url": "https://www.federalreserve.gov/econres/notes/feds-notes/introducing-private-credit-into-the-financial-accounts-of-the-united-states-20261016.html",
       "publishedAt": "2026-10-16T14:25:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "资本市场与金融稳定"
       ],
@@ -1387,7 +1475,7 @@
       "titleZh": null,
       "url": "https://www.nist.gov/news-events/news/2026/10/new-chip-based-tape-measure-light-could-revolutionize-mobile-timekeeping",
       "publishedAt": "2026-10-16T12:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片"
       ],
@@ -1422,7 +1510,7 @@
       "titleZh": null,
       "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
       "publishedAt": "2026-10-12T13:01:29.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "半导体制造",
@@ -1465,7 +1553,7 @@
       "titleZh": null,
       "url": "https://www.federalreserve.gov/econres/feds/measuring-and-projecting-us-investment-in-semiconductor-manufacturing-capacity.htm",
       "publishedAt": "2026-09-29T13:35:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "AI 算力与芯片",
         "半导体制造"
@@ -1598,7 +1686,7 @@
       "titleZh": null,
       "url": "https://www.nist.gov/news-events/news/2026/08/nist-joins-national-genesis-mission-accelerate-ai-innovation",
       "publishedAt": "2026-08-04T12:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "模型与平台"
       ],
@@ -1628,7 +1716,7 @@
       "titleZh": "AI 冲击下的私募信贷：BDC 对软件公司的风险暴露",
       "url": "https://www.bis.org/publ/bisbull128.htm",
       "publishedAt": "2026-07-14T00:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "资本市场与金融稳定",
         "企业应用与生产力"
@@ -1677,7 +1765,7 @@
       "titleZh": "Blackstone 2026 年中展望：AI 基建资本周期",
       "url": "https://www.blackstone.com/insights/article/2026-mid-year-investment-perspectives/",
       "publishedAt": "2026-06-30T00:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "数据中心与电力",
         "AI 算力与芯片",
@@ -1730,7 +1818,7 @@
       "titleZh": "BIS 年度经济报告：AI 乐观情绪、投资与下行风险",
       "url": "https://www.bis.org/publ/arpdf/ar2026e1.htm",
       "publishedAt": "2026-06-28T00:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "资本市场与金融稳定",
         "企业应用与生产力"
@@ -1780,7 +1868,7 @@
       "titleZh": null,
       "url": "https://www.nist.gov/news-events/news/2026/06/nist-mathematical-proof-supports-transition-continuous-monitor-and-update",
       "publishedAt": "2026-06-09T12:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "模型与平台"
       ],
@@ -1825,7 +1913,7 @@
       "titleZh": null,
       "url": "https://www.nist.gov/news-events/news/2026/06/new-ai-model-shows-how-evacuate-fires-one-safe-step-time",
       "publishedAt": "2026-06-04T12:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "模型与平台"
       ],
@@ -1869,7 +1957,7 @@
       "titleZh": null,
       "url": "https://www.nist.gov/news-events/news/2026/05/nist-expands-ai-consortiums-scope-calls-new-members",
       "publishedAt": "2026-05-29T12:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "资本市场与金融稳定"
       ],
@@ -1915,7 +2003,7 @@
       "titleZh": "AI 时代的金融稳定：算法架构为何会改变风险形态",
       "url": "https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb260521~4d8b12940b.en.html",
       "publishedAt": "2026-05-21T00:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "资本市场与金融稳定",
         "模型与平台"
@@ -1965,7 +2053,7 @@
       "titleZh": "IEA：数据中心用电激增，电力瓶颈正在成为 AI 扩张约束",
       "url": "https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions",
       "publishedAt": "2026-04-16T00:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "数据中心与电力",
         "AI 算力与芯片"
@@ -2016,7 +2104,7 @@
       "titleZh": "IMF 情景研究：AI 的全球经济与金融影响",
       "url": "https://www.imf.org/en/publications/imf-notes/issues/2026/04/03/global-economic-and-financial-implications-of-artificial-intelligence-lessons-from-a-574924",
       "publishedAt": "2026-04-03T00:00:00.000Z",
-      "discoveredAt": "2026-12-07T11:42:56.536Z",
+      "discoveredAt": "2026-12-08T13:22:35.011Z",
       "topics": [
         "企业应用与生产力",
         "资本市场与金融稳定",

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T11:42:56.536Z",
+  "generatedAt": "2026-12-08T13:22:35.011Z",
   "period": {
-    "from": "2026-12-06T10:31:14.537Z",
-    "to": "2026-12-07T11:42:56.536Z",
+    "from": "2026-12-07T11:42:56.536Z",
+    "to": "2026-12-08T13:22:35.011Z",
     "baseRef": "HEAD"
   },
   "summary": {
@@ -11,13 +11,27 @@
     "metricChanges": 0,
     "companyStatusChanges": 0,
     "companyAnalysisRefreshes": 0,
-    "newIntelligence": 0,
+    "newIntelligence": 3,
     "intelligenceAnalysisRefreshes": 0,
-    "totalChanges": 0
+    "totalChanges": 3
   },
   "affected": {
-    "stages": {},
-    "topics": {}
+    "stages": {
+      "design": 3,
+      "memory": 3,
+      "packaging": 3,
+      "ai-infrastructure": 3,
+      "equipment-materials": 3
+    },
+    "topics": {
+      "AI 算力与芯片": 3,
+      "半导体制造": 3,
+      "数据中心与电力": 1,
+      "模型与平台": 2,
+      "资本市场与金融稳定": 2,
+      "供应链与地缘政策": 2,
+      "企业应用与生产力": 1
+    }
   },
   "companies": {
     "filings": [],
@@ -26,7 +40,91 @@
     "analysis": []
   },
   "intelligence": {
-    "new": [],
+    "new": [
+      {
+        "id": "microsoft-blog-926ef7e1e573",
+        "publishedAt": "2026-12-08T12:00:02.000Z",
+        "source": "Microsoft 官方博客",
+        "sourceType": "公司观点",
+        "title": "AI safety can’t wait We need bold action now to protect the public",
+        "summary": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From healthcare to education, to science and citizen serv",
+        "topics": [
+          "AI 算力与芯片",
+          "半导体制造",
+          "数据中心与电力",
+          "模型与平台",
+          "资本市场与金融稳定",
+          "供应链与地缘政策"
+        ],
+        "relatedCompanies": [
+          "microsoft",
+          "amazon"
+        ],
+        "relatedStages": [
+          "design",
+          "memory",
+          "packaging",
+          "ai-infrastructure",
+          "equipment-materials"
+        ],
+        "analysisStatus": "error",
+        "sourceUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      },
+      {
+        "id": "nvidia-blog-9dc88386aad0",
+        "publishedAt": "2026-12-07T23:05:46.000Z",
+        "source": "NVIDIA 官方博客",
+        "sourceType": "公司观点",
+        "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+        "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But all of that still requires what every prior step forward in th",
+        "topics": [
+          "AI 算力与芯片",
+          "半导体制造",
+          "企业应用与生产力",
+          "供应链与地缘政策"
+        ],
+        "relatedCompanies": [
+          "nvidia",
+          "micron"
+        ],
+        "relatedStages": [
+          "design",
+          "memory",
+          "packaging",
+          "ai-infrastructure",
+          "equipment-materials"
+        ],
+        "analysisStatus": "error",
+        "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
+      },
+      {
+        "id": "nvidia-blog-f54128ca3bfc",
+        "publishedAt": "2026-12-07T22:09:17.000Z",
+        "source": "NVIDIA 官方博客",
+        "sourceType": "公司观点",
+        "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+        "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta and Paris. NVIDIA is hosting events showcasing new models and tools ",
+        "topics": [
+          "AI 算力与芯片",
+          "半导体制造",
+          "模型与平台",
+          "资本市场与金融稳定"
+        ],
+        "relatedCompanies": [
+          "nvidia",
+          "amazon"
+        ],
+        "relatedStages": [
+          "design",
+          "memory",
+          "packaging",
+          "ai-infrastructure",
+          "equipment-materials"
+        ],
+        "analysisStatus": "error",
+        "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+      }
+    ],
     "analysisRefreshed": []
   }
 }

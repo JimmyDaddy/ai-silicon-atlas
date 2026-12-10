@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T14:58:04.448Z",
+  "generatedAt": "2026-12-10T16:55:46.972Z",
   "sources": {
     "secEdgar": {
       "status": "ok",
       "provider": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/sec-api-documentation",
-      "startedAt": "2026-12-09T14:58:04.449Z",
-      "completedAt": "2026-12-09T14:59:56.350Z",
+      "startedAt": "2026-12-10T16:55:46.973Z",
+      "completedAt": "2026-12-10T16:57:36.091Z",
       "companyCount": 25,
       "completedCount": 25,
       "failedCount": 0,
@@ -19,14 +19,14 @@
       "status": "ok",
       "provider": "OpenDART",
       "url": "https://engopendart.fss.or.kr/",
-      "startedAt": "2026-12-09T14:58:04.453Z",
-      "completedAt": "2026-12-09T14:58:06.299Z",
+      "startedAt": "2026-12-10T16:55:46.978Z",
+      "completedAt": "2026-12-10T16:55:48.299Z",
       "companyCount": 2
     },
     "manual": {
       "status": "manual",
       "provider": "First-party IR",
-      "completedAt": "2026-12-09T14:58:04.448Z",
+      "completedAt": "2026-12-10T16:55:46.972Z",
       "companyCount": 4
     }
   },
@@ -34,21 +34,29 @@
     "adobe": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:47.157Z",
+      "checkedAt": "2026-12-10T16:57:22.026Z",
       "identifiers": {
         "ticker": "ADBE",
         "cik": "0000796343"
       },
       "entityName": "ADOBE INC.",
       "latestFiling": {
-        "form": "10-Q",
-        "filedAt": "2026-09-22",
-        "reportDate": "2026-08-28",
-        "accessionNumber": "0000796343-26-000156",
-        "title": "10-Q",
-        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm"
+        "form": "8-K",
+        "filedAt": "2026-12-09",
+        "reportDate": "2026-12-09",
+        "accessionNumber": "0000796343-26-000177",
+        "title": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm"
       },
       "recentFilings": [
+        {
+          "form": "8-K",
+          "filedAt": "2026-12-09",
+          "reportDate": "2026-12-09",
+          "accessionNumber": "0000796343-26-000177",
+          "title": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm"
+        },
         {
           "form": "10-Q",
           "filedAt": "2026-09-22",
@@ -104,14 +112,6 @@
           "accessionNumber": "0000796343-26-000101",
           "title": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000101/adbe-20260415.htm"
-        },
-        {
-          "form": "10-Q",
-          "filedAt": "2026-03-25",
-          "reportDate": "2026-02-27",
-          "accessionNumber": "0000796343-26-000056",
-          "title": "10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000056/adbe-20260227.htm"
         }
       ],
       "metrics": {
@@ -596,13 +596,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-05T10:51:59.566Z",
+      "metricsCheckedAt": "2026-12-10T16:57:22.026Z",
       "warnings": []
     },
     "alphabet": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:30.642Z",
+      "checkedAt": "2026-12-10T16:57:02.722Z",
       "identifiers": {
         "ticker": "GOOGL",
         "cik": "0001652044"
@@ -1138,13 +1138,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-03T00:37:37.137Z",
+      "metricsCheckedAt": "2026-12-10T16:57:02.722Z",
       "warnings": []
     },
     "amazon": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:33.688Z",
+      "checkedAt": "2026-12-10T16:57:10.489Z",
       "identifiers": {
         "ticker": "AMZN",
         "cik": "0001018724"
@@ -1634,7 +1634,7 @@
     "amd": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:34.654Z",
+      "checkedAt": "2026-12-10T16:56:03.279Z",
       "identifiers": {
         "ticker": "AMD",
         "cik": "0000002488"
@@ -2202,7 +2202,7 @@
     "amkor": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:06.765Z",
+      "checkedAt": "2026-12-10T16:56:32.146Z",
       "identifiers": {
         "ticker": "AMKR",
         "cik": "0001047127"
@@ -2764,13 +2764,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-03T00:37:14.665Z",
+      "metricsCheckedAt": "2026-12-10T16:56:32.146Z",
       "warnings": []
     },
     "applied-materials": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:46.611Z",
+      "checkedAt": "2026-12-10T16:56:13.274Z",
       "identifiers": {
         "ticker": "AMAT",
         "cik": "0000006951"
@@ -3338,7 +3338,7 @@
     "arista-networks": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:08.657Z",
+      "checkedAt": "2026-12-10T16:56:43.082Z",
       "identifiers": {
         "ticker": "ANET",
         "cik": "0001596532"
@@ -3906,7 +3906,7 @@
     "arm": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:14.778Z",
+      "checkedAt": "2026-12-10T16:55:50.803Z",
       "identifiers": {
         "ticker": "ARM",
         "cik": "0001973239"
@@ -4474,7 +4474,7 @@
     "ase-technology": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:59.095Z",
+      "checkedAt": "2026-12-10T16:56:28.881Z",
       "identifiers": {
         "ticker": "ASX",
         "cik": "0001122411"
@@ -4884,7 +4884,7 @@
     "asml": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:43.563Z",
+      "checkedAt": "2026-12-10T16:56:12.115Z",
       "identifiers": {
         "ticker": "ASML",
         "cik": "0000937966"
@@ -5374,7 +5374,7 @@
     "broadcom": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:42.886Z",
+      "checkedAt": "2026-12-10T16:56:04.053Z",
       "identifiers": {
         "ticker": "AVGO",
         "cik": "0001730168"
@@ -5382,13 +5382,21 @@
       "entityName": "Broadcom Inc.",
       "latestFiling": {
         "form": "8-K",
-        "filedAt": "2026-10-27",
-        "reportDate": "2026-10-26",
-        "accessionNumber": "0001193125-26-434271",
+        "filedAt": "2026-12-09",
+        "reportDate": "2026-12-09",
+        "accessionNumber": "0001730168-26-000089",
         "title": "8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
       },
       "recentFilings": [
+        {
+          "form": "8-K",
+          "filedAt": "2026-12-09",
+          "reportDate": "2026-12-09",
+          "accessionNumber": "0001730168-26-000089",
+          "title": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+        },
         {
           "form": "8-K",
           "filedAt": "2026-10-27",
@@ -5444,14 +5452,6 @@
           "accessionNumber": "0001730168-26-000054",
           "title": "10-Q",
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000054/avgo-20260503.htm"
-        },
-        {
-          "form": "8-K",
-          "filedAt": "2026-06-03",
-          "reportDate": "2026-06-03",
-          "accessionNumber": "0001730168-26-000051",
-          "title": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000051/avgo-20260603.htm"
         }
       ],
       "metrics": {
@@ -5856,7 +5856,7 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-03T00:36:42.026Z",
+      "metricsCheckedAt": "2026-12-10T16:56:04.053Z",
       "warnings": [
         "Ignored stale netIncome metric ending 2024-11-03"
       ]
@@ -5864,7 +5864,7 @@
     "cadence": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:13.783Z",
+      "checkedAt": "2026-12-10T16:55:47.841Z",
       "identifiers": {
         "ticker": "CDNS",
         "cik": "0000813672"
@@ -6432,7 +6432,7 @@
     "equinix": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:17.726Z",
+      "checkedAt": "2026-12-10T16:56:50.119Z",
       "identifiers": {
         "ticker": "EQIX",
         "cik": "0001101239"
@@ -6922,7 +6922,7 @@
     "jcet": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-09T14:58:04.448Z",
+      "checkedAt": "2026-12-10T16:55:46.972Z",
       "identifiers": {},
       "sourceUrl": "https://www.jcetglobal.com/",
       "latestFiling": null,
@@ -6936,7 +6936,7 @@
     "kla": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:49.755Z",
+      "checkedAt": "2026-12-10T16:56:16.469Z",
       "identifiers": {
         "ticker": "KLAC",
         "cik": "0000319201"
@@ -7504,7 +7504,7 @@
     "mediatek": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-09T14:58:04.448Z",
+      "checkedAt": "2026-12-10T16:55:46.972Z",
       "identifiers": {},
       "sourceUrl": "https://corp.mediatek.com/investor-relations",
       "latestFiling": null,
@@ -7518,7 +7518,7 @@
     "meta-platforms": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:36.871Z",
+      "checkedAt": "2026-12-10T16:57:11.174Z",
       "identifiers": {
         "ticker": "META",
         "cik": "0001326801"
@@ -8086,7 +8086,7 @@
     "micron": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:55.986Z",
+      "checkedAt": "2026-12-10T16:56:26.350Z",
       "identifiers": {
         "ticker": "MU",
         "cik": "0000723125"
@@ -8654,7 +8654,7 @@
     "microsoft": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:29.946Z",
+      "checkedAt": "2026-12-10T16:56:53.176Z",
       "identifiers": {
         "ticker": "MSFT",
         "cik": "0000789019"
@@ -8662,13 +8662,21 @@
       "entityName": "MICROSOFT CORP",
       "latestFiling": {
         "form": "8-K",
-        "filedAt": "2026-11-05",
-        "reportDate": "2026-11-04",
-        "accessionNumber": "0001193125-26-448357",
+        "filedAt": "2026-12-09",
+        "reportDate": "2026-12-08",
+        "accessionNumber": "0001193125-26-492053",
         "title": "8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
       },
       "recentFilings": [
+        {
+          "form": "8-K",
+          "filedAt": "2026-12-09",
+          "reportDate": "2026-12-08",
+          "accessionNumber": "0001193125-26-492053",
+          "title": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm"
+        },
         {
           "form": "8-K",
           "filedAt": "2026-11-05",
@@ -8724,14 +8732,6 @@
           "accessionNumber": "0001193125-26-323660",
           "title": "10-K",
           "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
-        },
-        {
-          "form": "8-K",
-          "filedAt": "2026-07-29",
-          "reportDate": "2026-07-29",
-          "accessionNumber": "0001193125-26-323632",
-          "title": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323632/msft-20260729.htm"
         }
       ],
       "metrics": {
@@ -9216,27 +9216,43 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-05T10:51:31.511Z",
+      "metricsCheckedAt": "2026-12-10T16:56:53.176Z",
       "warnings": []
     },
     "nvidia": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:21.569Z",
+      "checkedAt": "2026-12-10T16:55:53.818Z",
       "identifiers": {
         "ticker": "NVDA",
         "cik": "0001045810"
       },
       "entityName": "NVIDIA CORP",
       "latestFiling": {
-        "form": "8-K",
-        "filedAt": "2026-11-23",
-        "reportDate": "2026-11-22",
-        "accessionNumber": "0001045810-26-000090",
-        "title": "8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+        "form": "10-Q",
+        "filedAt": "2026-12-09",
+        "reportDate": "2026-10-25",
+        "accessionNumber": "0001045810-26-000101",
+        "title": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
       },
       "recentFilings": [
+        {
+          "form": "10-Q",
+          "filedAt": "2026-12-09",
+          "reportDate": "2026-10-25",
+          "accessionNumber": "0001045810-26-000101",
+          "title": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+        },
+        {
+          "form": "8-K",
+          "filedAt": "2026-12-09",
+          "reportDate": "2026-12-07",
+          "accessionNumber": "0001045810-26-000100",
+          "title": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+        },
         {
           "form": "8-K",
           "filedAt": "2026-11-23",
@@ -9284,74 +9300,58 @@
           "accessionNumber": "0001045810-26-000073",
           "title": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm"
-        },
-        {
-          "form": "8-K",
-          "filedAt": "2026-08-17",
-          "reportDate": "2026-08-17",
-          "accessionNumber": "0001045810-26-000069",
-          "title": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm"
-        },
-        {
-          "form": "8-K",
-          "filedAt": "2026-07-02",
-          "reportDate": "2026-06-28",
-          "accessionNumber": "0001045810-26-000060",
-          "title": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000060/nvda-20260628.htm"
         }
       ],
       "metrics": {
         "revenue": {
           "label": "Revenues",
-          "value": 96221000000,
+          "value": 115844000000,
           "unit": "USD",
-          "periodStart": "2026-04-27",
-          "periodEnd": "2026-07-26",
-          "filedAt": "2026-08-26",
+          "periodStart": "2026-07-27",
+          "periodEnd": "2026-10-25",
+          "filedAt": "2026-12-09",
           "form": "10-Q",
           "fiscalYear": 2027,
-          "fiscalPeriod": "Q2",
+          "fiscalPeriod": "Q3",
           "taxonomy": "us-gaap",
           "tag": "Revenues"
         },
         "netIncome": {
           "label": "Net Income (Loss) Attributable to Parent",
-          "value": 59688000000,
+          "value": 65287000000,
           "unit": "USD",
-          "periodStart": "2026-04-27",
-          "periodEnd": "2026-07-26",
-          "filedAt": "2026-08-26",
+          "periodStart": "2026-07-27",
+          "periodEnd": "2026-10-25",
+          "filedAt": "2026-12-09",
           "form": "10-Q",
           "fiscalYear": 2027,
-          "fiscalPeriod": "Q2",
+          "fiscalPeriod": "Q3",
           "taxonomy": "us-gaap",
           "tag": "NetIncomeLoss"
         },
         "assets": {
           "label": "Assets",
-          "value": 320272000000,
+          "value": 372188000000,
           "unit": "USD",
           "periodStart": null,
-          "periodEnd": "2026-07-26",
-          "filedAt": "2026-08-26",
+          "periodEnd": "2026-10-25",
+          "filedAt": "2026-12-09",
           "form": "10-Q",
           "fiscalYear": 2027,
-          "fiscalPeriod": "Q2",
+          "fiscalPeriod": "Q3",
           "taxonomy": "us-gaap",
           "tag": "Assets"
         },
         "cash": {
           "label": "Cash and Cash Equivalents, at Carrying Value",
-          "value": 22443000000,
+          "value": 29089000000,
           "unit": "USD",
           "periodStart": null,
-          "periodEnd": "2026-07-26",
-          "filedAt": "2026-08-26",
+          "periodEnd": "2026-10-25",
+          "filedAt": "2026-12-09",
           "form": "10-Q",
           "fiscalYear": 2027,
-          "fiscalPeriod": "Q2",
+          "fiscalPeriod": "Q3",
           "taxonomy": "us-gaap",
           "tag": "CashAndCashEquivalentsAtCarryingValue"
         }
@@ -9360,66 +9360,66 @@
         "revenue": [
           {
             "label": "Revenues",
-            "value": 96221000000,
+            "value": 115844000000,
             "unit": "USD",
-            "periodStart": "2026-04-27",
-            "periodEnd": "2026-07-26",
-            "filedAt": "2026-08-26",
+            "periodStart": "2026-07-27",
+            "periodEnd": "2026-10-25",
+            "filedAt": "2026-12-09",
             "form": "10-Q",
             "fiscalYear": 2027,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "Revenues"
           },
           {
             "label": "Revenues",
-            "value": 46743000000,
+            "value": 57006000000,
             "unit": "USD",
-            "periodStart": "2025-04-28",
-            "periodEnd": "2025-07-27",
-            "filedAt": "2026-08-26",
+            "periodStart": "2025-07-28",
+            "periodEnd": "2025-10-26",
+            "filedAt": "2026-12-09",
             "form": "10-Q",
             "fiscalYear": 2027,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "Revenues"
           },
           {
             "label": "Revenues",
-            "value": 30040000000,
+            "value": 35082000000,
             "unit": "USD",
-            "periodStart": "2024-04-29",
-            "periodEnd": "2024-07-28",
-            "filedAt": "2025-08-27",
+            "periodStart": "2024-07-29",
+            "periodEnd": "2024-10-27",
+            "filedAt": "2025-11-19",
             "form": "10-Q",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "Revenues"
           },
           {
             "label": "Revenues",
-            "value": 13507000000,
+            "value": 18120000000,
             "unit": "USD",
-            "periodStart": "2023-05-01",
-            "periodEnd": "2023-07-30",
-            "filedAt": "2024-08-28",
+            "periodStart": "2023-07-31",
+            "periodEnd": "2023-10-29",
+            "filedAt": "2024-11-20",
             "form": "10-Q",
             "fiscalYear": 2025,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "Revenues"
           },
           {
             "label": "Revenues",
-            "value": 6704000000,
+            "value": 5931000000,
             "unit": "USD",
-            "periodStart": "2022-05-02",
-            "periodEnd": "2022-07-31",
-            "filedAt": "2023-08-28",
+            "periodStart": "2022-08-01",
+            "periodEnd": "2022-10-30",
+            "filedAt": "2023-11-21",
             "form": "10-Q",
             "fiscalYear": 2024,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "Revenues"
           }
@@ -9427,71 +9427,84 @@
         "netIncome": [
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 59688000000,
+            "value": 65287000000,
             "unit": "USD",
-            "periodStart": "2026-04-27",
-            "periodEnd": "2026-07-26",
-            "filedAt": "2026-08-26",
+            "periodStart": "2026-07-27",
+            "periodEnd": "2026-10-25",
+            "filedAt": "2026-12-09",
             "form": "10-Q",
             "fiscalYear": 2027,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           },
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 26422000000,
+            "value": 31910000000,
             "unit": "USD",
-            "periodStart": "2025-04-28",
-            "periodEnd": "2025-07-27",
-            "filedAt": "2026-08-26",
+            "periodStart": "2025-07-28",
+            "periodEnd": "2025-10-26",
+            "filedAt": "2026-12-09",
             "form": "10-Q",
             "fiscalYear": 2027,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           },
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 16599000000,
+            "value": 19309000000,
             "unit": "USD",
-            "periodStart": "2024-04-29",
-            "periodEnd": "2024-07-28",
-            "filedAt": "2025-08-27",
+            "periodStart": "2024-07-29",
+            "periodEnd": "2024-10-27",
+            "filedAt": "2025-11-19",
             "form": "10-Q",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           },
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 6188000000,
+            "value": 9243000000,
             "unit": "USD",
-            "periodStart": "2023-05-01",
-            "periodEnd": "2023-07-30",
-            "filedAt": "2024-08-28",
+            "periodStart": "2023-07-31",
+            "periodEnd": "2023-10-29",
+            "filedAt": "2024-11-20",
             "form": "10-Q",
             "fiscalYear": 2025,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           },
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 656000000,
+            "value": 680000000,
             "unit": "USD",
-            "periodStart": "2022-05-02",
-            "periodEnd": "2022-07-31",
-            "filedAt": "2023-08-28",
+            "periodStart": "2022-08-01",
+            "periodEnd": "2022-10-30",
+            "filedAt": "2023-11-21",
             "form": "10-Q",
             "fiscalYear": 2024,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           }
         ],
         "assets": [
+          {
+            "label": "Assets",
+            "value": 372188000000,
+            "unit": "USD",
+            "periodStart": null,
+            "periodEnd": "2026-10-25",
+            "filedAt": "2026-12-09",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q3",
+            "taxonomy": "us-gaap",
+            "tag": "Assets"
+          },
           {
             "label": "Assets",
             "value": 320272000000,
@@ -9524,10 +9537,10 @@
             "unit": "USD",
             "periodStart": null,
             "periodEnd": "2026-01-25",
-            "filedAt": "2026-08-26",
+            "filedAt": "2026-12-09",
             "form": "10-Q",
             "fiscalYear": 2027,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "Assets"
           },
@@ -9582,22 +9595,22 @@
             "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "Assets"
-          },
-          {
-            "label": "Assets",
-            "value": 96013000000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2024-10-27",
-            "filedAt": "2024-11-20",
-            "form": "10-Q",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "Q3",
-            "taxonomy": "us-gaap",
-            "tag": "Assets"
           }
         ],
         "cash": [
+          {
+            "label": "Cash and Cash Equivalents, at Carrying Value",
+            "value": 29089000000,
+            "unit": "USD",
+            "periodStart": null,
+            "periodEnd": "2026-10-25",
+            "filedAt": "2026-12-09",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q3",
+            "taxonomy": "us-gaap",
+            "tag": "CashAndCashEquivalentsAtCarryingValue"
+          },
           {
             "label": "Cash and Cash Equivalents, at Carrying Value",
             "value": 22443000000,
@@ -9630,10 +9643,10 @@
             "unit": "USD",
             "periodStart": null,
             "periodEnd": "2026-01-25",
-            "filedAt": "2026-08-26",
+            "filedAt": "2026-12-09",
             "form": "10-Q",
             "fiscalYear": 2027,
-            "fiscalPeriod": "Q2",
+            "fiscalPeriod": "Q3",
             "taxonomy": "us-gaap",
             "tag": "CashAndCashEquivalentsAtCarryingValue"
           },
@@ -9688,23 +9701,10 @@
             "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "CashAndCashEquivalentsAtCarryingValue"
-          },
-          {
-            "label": "Cash and Cash Equivalents, at Carrying Value",
-            "value": 9107000000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2024-10-27",
-            "filedAt": "2024-11-20",
-            "form": "10-Q",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "Q3",
-            "taxonomy": "us-gaap",
-            "tag": "CashAndCashEquivalentsAtCarryingValue"
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-09T14:58:21.569Z",
+      "metricsCheckedAt": "2026-12-10T16:55:53.818Z",
       "warnings": [
         "Ignored stale capex metric ending 2020-07-26"
       ]
@@ -9712,7 +9712,7 @@
     "palantir": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:46.362Z",
+      "checkedAt": "2026-12-10T16:57:14.290Z",
       "identifiers": {
         "ticker": "PLTR",
         "cik": "0001321655"
@@ -10274,13 +10274,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-03T00:37:50.303Z",
+      "metricsCheckedAt": "2026-12-10T16:57:14.290Z",
       "warnings": []
     },
     "salesforce": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:50.134Z",
+      "checkedAt": "2026-12-10T16:57:32.280Z",
       "identifiers": {
         "ticker": "CRM",
         "cik": "0001108524"
@@ -10887,7 +10887,7 @@
     "samsung-electronics": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-09T14:58:04.454Z",
+      "checkedAt": "2026-12-10T16:55:46.978Z",
       "identifiers": {
         "corpCode": "00126380"
       },
@@ -10902,7 +10902,7 @@
     "servicenow": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:53.203Z",
+      "checkedAt": "2026-12-10T16:57:33.072Z",
       "identifiers": {
         "ticker": "NOW",
         "cik": "0001373715"
@@ -11470,7 +11470,7 @@
     "sk-hynix": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-09T14:58:05.737Z",
+      "checkedAt": "2026-12-10T16:55:47.948Z",
       "identifiers": {
         "corpCode": "00164779"
       },
@@ -11485,7 +11485,7 @@
     "smic": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-09T14:58:04.448Z",
+      "checkedAt": "2026-12-10T16:55:46.972Z",
       "identifiers": {},
       "sourceUrl": "https://www.smics.com/en/site/company",
       "latestFiling": null,
@@ -11499,7 +11499,7 @@
     "supermicro": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:14.642Z",
+      "checkedAt": "2026-12-10T16:56:46.978Z",
       "identifiers": {
         "ticker": "SMCI",
         "cik": "0001375365"
@@ -12067,7 +12067,7 @@
     "synopsys": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:04.449Z",
+      "checkedAt": "2026-12-10T16:55:46.973Z",
       "identifiers": {
         "ticker": "SNPS",
         "cik": "0000883241"
@@ -12635,7 +12635,7 @@
     "tokyo-electron": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-09T14:58:04.448Z",
+      "checkedAt": "2026-12-10T16:55:46.972Z",
       "identifiers": {},
       "sourceUrl": "https://www.tel.com/ir/",
       "latestFiling": null,
@@ -12649,7 +12649,7 @@
     "tsmc": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:58:52.908Z",
+      "checkedAt": "2026-12-10T16:56:19.643Z",
       "identifiers": {
         "ticker": "TSM",
         "cik": "0001046179"
@@ -12657,13 +12657,21 @@
       "entityName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "latestFiling": {
         "form": "6-K",
-        "filedAt": "2026-11-25",
-        "reportDate": "2026-11-25",
-        "accessionNumber": "0001046179-26-000807",
+        "filedAt": "2026-12-10",
+        "reportDate": "2026-11-30",
+        "accessionNumber": "0001046179-26-000870",
         "title": "6-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
       },
       "recentFilings": [
+        {
+          "form": "6-K",
+          "filedAt": "2026-12-10",
+          "reportDate": "2026-11-30",
+          "accessionNumber": "0001046179-26-000870",
+          "title": "6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm"
+        },
         {
           "form": "6-K",
           "filedAt": "2026-11-25",
@@ -12719,14 +12727,6 @@
           "accessionNumber": "0001046179-26-000728",
           "title": "6-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000728/tsm-monthend6kx20261022.htm"
-        },
-        {
-          "form": "6-K",
-          "filedAt": "2026-10-15",
-          "reportDate": "2026-09-30",
-          "accessionNumber": "0001046179-26-000726",
-          "title": "6-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/tsm-20261015x6k.htm"
         }
       ],
       "metrics": {
@@ -13001,13 +13001,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-03T00:36:57.744Z",
+      "metricsCheckedAt": "2026-12-10T16:56:19.643Z",
       "warnings": []
     },
     "vertiv": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-09T14:59:11.435Z",
+      "checkedAt": "2026-12-10T16:56:44.292Z",
       "identifiers": {
         "ticker": "VRT",
         "cik": "0001674101"

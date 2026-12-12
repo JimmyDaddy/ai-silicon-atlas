@@ -1,71 +1,111 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T18:19:22.615Z",
+  "generatedAt": "2026-12-12T17:00:33.663Z",
   "period": {
-    "from": "2026-12-10T16:58:14.830Z",
-    "to": "2026-12-11T18:19:22.615Z",
+    "from": "2026-12-11T18:19:22.615Z",
+    "to": "2026-12-12T17:00:33.663Z",
     "baseRef": "HEAD"
   },
   "summary": {
-    "newFilings": 0,
-    "metricChanges": 0,
+    "newFilings": 1,
+    "metricChanges": 5,
     "companyStatusChanges": 0,
     "companyAnalysisRefreshes": 0,
-    "newIntelligence": 1,
+    "newIntelligence": 0,
     "intelligenceAnalysisRefreshes": 0,
-    "totalChanges": 1
+    "totalChanges": 6
   },
   "affected": {
     "stages": {
-      "design": 1,
-      "memory": 1,
-      "packaging": 1,
-      "ai-infrastructure": 1,
-      "equipment-materials": 1
+      "equipment-materials": 6
     },
-    "topics": {
-      "AI 算力与芯片": 1,
-      "半导体制造": 1,
-      "模型与平台": 1,
-      "企业应用与生产力": 1
-    }
+    "topics": {}
   },
   "companies": {
-    "filings": [],
-    "metrics": [],
+    "filings": [
+      {
+        "company": "applied-materials",
+        "stage": "equipment-materials",
+        "form": "10-K",
+        "filedAt": "2026-12-11",
+        "reportDate": "2026-10-25",
+        "accessionNumber": "0001628280-26-078645",
+        "title": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+      }
+    ],
+    "metrics": [
+      {
+        "company": "applied-materials",
+        "stage": "equipment-materials",
+        "metric": "revenue",
+        "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+        "value": 34446000000,
+        "previousValue": 9115000000,
+        "changePercent": 277.9,
+        "unit": "USD",
+        "periodEnd": "2026-10-25",
+        "previousPeriodEnd": "2026-07-26",
+        "sourceForm": "10-K"
+      },
+      {
+        "company": "applied-materials",
+        "stage": "equipment-materials",
+        "metric": "netIncome",
+        "label": "Net Income (Loss) Attributable to Parent",
+        "value": 10088000000,
+        "previousValue": 2538000000,
+        "changePercent": 297.48,
+        "unit": "USD",
+        "periodEnd": "2026-10-25",
+        "previousPeriodEnd": "2026-07-26",
+        "sourceForm": "10-K"
+      },
+      {
+        "company": "applied-materials",
+        "stage": "equipment-materials",
+        "metric": "assets",
+        "label": "Assets",
+        "value": 45400000000,
+        "previousValue": 43522000000,
+        "changePercent": 4.32,
+        "unit": "USD",
+        "periodEnd": "2026-10-25",
+        "previousPeriodEnd": "2026-07-26",
+        "sourceForm": "10-K"
+      },
+      {
+        "company": "applied-materials",
+        "stage": "equipment-materials",
+        "metric": "cash",
+        "label": "Cash and Cash Equivalents, at Carrying Value",
+        "value": 7239000000,
+        "previousValue": 7037000000,
+        "changePercent": 2.87,
+        "unit": "USD",
+        "periodEnd": "2026-10-25",
+        "previousPeriodEnd": "2026-07-26",
+        "sourceForm": "10-K"
+      },
+      {
+        "company": "applied-materials",
+        "stage": "equipment-materials",
+        "metric": "capex",
+        "label": "Payments to Acquire Property, Plant, and Equipment",
+        "value": 2672000000,
+        "previousValue": 1988000000,
+        "changePercent": 34.41,
+        "unit": "USD",
+        "periodEnd": "2026-10-25",
+        "previousPeriodEnd": "2026-07-26",
+        "sourceForm": "10-K"
+      }
+    ],
     "statuses": [],
     "analysis": []
   },
   "intelligence": {
-    "new": [
-      {
-        "id": "nvidia-blog-baf7193e75c1",
-        "publishedAt": "2026-12-10T17:00:35.000Z",
-        "source": "NVIDIA 官方博客",
-        "sourceType": "公司观点",
-        "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-        "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through natural-language instruc",
-        "topics": [
-          "AI 算力与芯片",
-          "半导体制造",
-          "模型与平台",
-          "企业应用与生产力"
-        ],
-        "relatedCompanies": [
-          "nvidia",
-          "microsoft"
-        ],
-        "relatedStages": [
-          "design",
-          "memory",
-          "packaging",
-          "ai-infrastructure",
-          "equipment-materials"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
-      }
-    ],
+    "new": [],
     "analysisRefreshed": []
   }
 }

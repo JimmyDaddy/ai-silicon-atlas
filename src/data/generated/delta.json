@@ -1,67 +1,56 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:34:54.251Z",
+  "generatedAt": "2026-12-15T21:47:23.064Z",
   "period": {
-    "from": "2026-12-13T16:07:36.954Z",
-    "to": "2026-12-14T17:34:54.251Z",
+    "from": "2026-12-14T17:34:54.251Z",
+    "to": "2026-12-15T21:47:23.064Z",
     "baseRef": "HEAD"
   },
   "summary": {
-    "newFilings": 0,
+    "newFilings": 2,
     "metricChanges": 0,
     "companyStatusChanges": 0,
     "companyAnalysisRefreshes": 0,
-    "newIntelligence": 1,
+    "newIntelligence": 0,
     "intelligenceAnalysisRefreshes": 0,
-    "totalChanges": 1
+    "totalChanges": 2
   },
   "affected": {
     "stages": {
-      "models-platforms": 1,
-      "ai-applications": 1,
-      "design": 1,
+      "ai-infrastructure": 1,
       "eda-ip": 1
     },
-    "topics": {
-      "模型与平台": 1,
-      "企业应用与生产力": 1,
-      "资本市场与金融稳定": 1
-    }
+    "topics": {}
   },
   "companies": {
-    "filings": [],
+    "filings": [
+      {
+        "company": "equinix",
+        "stage": "ai-infrastructure",
+        "form": "8-K",
+        "filedAt": "2026-12-14",
+        "reportDate": "2026-12-14",
+        "accessionNumber": "0001104659-26-136948",
+        "title": "FORM 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm"
+      },
+      {
+        "company": "synopsys",
+        "stage": "eda-ip",
+        "form": "8-K",
+        "filedAt": "2026-12-14",
+        "reportDate": "2026-12-09",
+        "accessionNumber": "0001193125-26-496038",
+        "title": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm"
+      }
+    ],
     "metrics": [],
     "statuses": [],
     "analysis": []
   },
   "intelligence": {
-    "new": [
-      {
-        "id": "nvidia-blog-ef287b396fa4",
-        "publishedAt": "2026-12-14T17:00:57.000Z",
-        "source": "NVIDIA 官方博客",
-        "sourceType": "公司观点",
-        "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-        "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots to scalable AI agents. Models improve every few months, giving p",
-        "topics": [
-          "模型与平台",
-          "企业应用与生产力",
-          "资本市场与金融稳定"
-        ],
-        "relatedCompanies": [
-          "nvidia",
-          "cadence"
-        ],
-        "relatedStages": [
-          "models-platforms",
-          "ai-applications",
-          "design",
-          "eda-ip"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
-      }
-    ],
+    "new": [],
     "analysisRefreshed": []
   }
 }

@@ -1,48 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T21:47:23.064Z",
+  "generatedAt": "2026-12-16T13:33:35.181Z",
   "period": {
-    "from": "2026-12-14T17:34:54.251Z",
-    "to": "2026-12-15T21:47:23.064Z",
+    "from": "2026-12-15T21:47:23.064Z",
+    "to": "2026-12-16T13:33:35.181Z",
     "baseRef": "HEAD"
   },
   "summary": {
-    "newFilings": 2,
+    "newFilings": 1,
     "metricChanges": 0,
     "companyStatusChanges": 0,
     "companyAnalysisRefreshes": 0,
     "newIntelligence": 0,
     "intelligenceAnalysisRefreshes": 0,
-    "totalChanges": 2
+    "totalChanges": 1
   },
   "affected": {
     "stages": {
-      "ai-infrastructure": 1,
-      "eda-ip": 1
+      "manufacturing": 1
     },
     "topics": {}
   },
   "companies": {
     "filings": [
       {
-        "company": "equinix",
-        "stage": "ai-infrastructure",
-        "form": "8-K",
-        "filedAt": "2026-12-14",
-        "reportDate": "2026-12-14",
-        "accessionNumber": "0001104659-26-136948",
-        "title": "FORM 8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm"
-      },
-      {
-        "company": "synopsys",
-        "stage": "eda-ip",
-        "form": "8-K",
-        "filedAt": "2026-12-14",
-        "reportDate": "2026-12-09",
-        "accessionNumber": "0001193125-26-496038",
-        "title": "8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm"
+        "company": "tsmc",
+        "stage": "manufacturing",
+        "form": "6-K",
+        "filedAt": "2026-12-16",
+        "reportDate": "2026-12-16",
+        "accessionNumber": "0001046179-26-000876",
+        "title": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm"
       }
     ],
     "metrics": [],

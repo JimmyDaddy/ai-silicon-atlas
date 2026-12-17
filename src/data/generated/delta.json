@@ -1,40 +1,93 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T13:33:35.181Z",
+  "generatedAt": "2026-12-17T08:33:11.748Z",
   "period": {
-    "from": "2026-12-15T21:47:23.064Z",
-    "to": "2026-12-16T13:33:35.181Z",
+    "from": "2026-12-16T13:33:35.181Z",
+    "to": "2026-12-17T08:33:11.748Z",
     "baseRef": "HEAD"
   },
   "summary": {
     "newFilings": 1,
-    "metricChanges": 0,
+    "metricChanges": 4,
     "companyStatusChanges": 0,
     "companyAnalysisRefreshes": 0,
     "newIntelligence": 0,
     "intelligenceAnalysisRefreshes": 0,
-    "totalChanges": 1
+    "totalChanges": 5
   },
   "affected": {
     "stages": {
-      "manufacturing": 1
+      "design": 5
     },
     "topics": {}
   },
   "companies": {
     "filings": [
       {
-        "company": "tsmc",
-        "stage": "manufacturing",
-        "form": "6-K",
+        "company": "broadcom",
+        "stage": "design",
+        "form": "10-K",
         "filedAt": "2026-12-16",
-        "reportDate": "2026-12-16",
-        "accessionNumber": "0001046179-26-000876",
-        "title": "6-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm"
+        "reportDate": "2026-11-01",
+        "accessionNumber": "0001730168-26-000094",
+        "title": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
       }
     ],
-    "metrics": [],
+    "metrics": [
+      {
+        "company": "broadcom",
+        "stage": "design",
+        "metric": "revenue",
+        "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+        "value": 106531000000,
+        "previousValue": 29591000000,
+        "changePercent": 260.01,
+        "unit": "USD",
+        "periodEnd": "2026-11-01",
+        "previousPeriodEnd": "2026-08-02",
+        "sourceForm": "10-K"
+      },
+      {
+        "company": "broadcom",
+        "stage": "design",
+        "metric": "assets",
+        "label": "Assets",
+        "value": 203203000000,
+        "previousValue": 188148000000,
+        "changePercent": 8,
+        "unit": "USD",
+        "periodEnd": "2026-11-01",
+        "previousPeriodEnd": "2026-08-02",
+        "sourceForm": "10-K"
+      },
+      {
+        "company": "broadcom",
+        "stage": "design",
+        "metric": "cash",
+        "label": "Cash and Cash Equivalents, at Carrying Value",
+        "value": 28624000000,
+        "previousValue": 23975000000,
+        "changePercent": 19.39,
+        "unit": "USD",
+        "periodEnd": "2026-11-01",
+        "previousPeriodEnd": "2026-08-02",
+        "sourceForm": "10-K"
+      },
+      {
+        "company": "broadcom",
+        "stage": "design",
+        "metric": "capex",
+        "label": "Payments to Acquire Property, Plant, and Equipment",
+        "value": 1958000000,
+        "previousValue": 1013000000,
+        "changePercent": 93.29,
+        "unit": "USD",
+        "periodEnd": "2026-11-01",
+        "previousPeriodEnd": "2026-08-02",
+        "sourceForm": "10-K"
+      }
+    ],
     "statuses": [],
     "analysis": []
   },

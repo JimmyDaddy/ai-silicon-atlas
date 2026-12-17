@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T13:31:39.549Z",
+  "generatedAt": "2026-12-17T08:31:02.682Z",
   "sources": {
     "secEdgar": {
       "status": "ok",
       "provider": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/sec-api-documentation",
-      "startedAt": "2026-12-16T13:31:39.549Z",
-      "completedAt": "2026-12-16T13:32:57.908Z",
+      "startedAt": "2026-12-17T08:31:02.682Z",
+      "completedAt": "2026-12-17T08:32:36.256Z",
       "companyCount": 25,
       "completedCount": 25,
       "failedCount": 0,
@@ -19,14 +19,14 @@
       "status": "ok",
       "provider": "OpenDART",
       "url": "https://engopendart.fss.or.kr/",
-      "startedAt": "2026-12-16T13:31:39.553Z",
-      "completedAt": "2026-12-16T13:31:40.969Z",
+      "startedAt": "2026-12-17T08:31:02.687Z",
+      "completedAt": "2026-12-17T08:31:05.458Z",
       "companyCount": 2
     },
     "manual": {
       "status": "manual",
       "provider": "First-party IR",
-      "completedAt": "2026-12-16T13:31:39.549Z",
+      "completedAt": "2026-12-17T08:31:02.682Z",
       "companyCount": 4
     }
   },
@@ -34,7 +34,7 @@
     "adobe": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:48.522Z",
+      "checkedAt": "2026-12-17T08:32:27.099Z",
       "identifiers": {
         "ticker": "ADBE",
         "cik": "0000796343"
@@ -602,7 +602,7 @@
     "alphabet": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:36.159Z",
+      "checkedAt": "2026-12-17T08:32:10.693Z",
       "identifiers": {
         "ticker": "GOOGL",
         "cik": "0001652044"
@@ -1144,7 +1144,7 @@
     "amazon": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:39.538Z",
+      "checkedAt": "2026-12-17T08:32:13.848Z",
       "identifiers": {
         "ticker": "AMZN",
         "cik": "0001018724"
@@ -1634,7 +1634,7 @@
     "amd": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:31:49.698Z",
+      "checkedAt": "2026-12-17T08:31:15.827Z",
       "identifiers": {
         "ticker": "AMD",
         "cik": "0000002488"
@@ -2196,13 +2196,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-09T14:58:34.654Z",
+      "metricsCheckedAt": "2026-12-17T08:31:15.827Z",
       "warnings": []
     },
     "amkor": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:17.611Z",
+      "checkedAt": "2026-12-17T08:31:54.545Z",
       "identifiers": {
         "ticker": "AMKR",
         "cik": "0001047127"
@@ -2770,7 +2770,7 @@
     "applied-materials": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:31:58.916Z",
+      "checkedAt": "2026-12-17T08:31:33.427Z",
       "identifiers": {
         "ticker": "AMAT",
         "cik": "0000006951"
@@ -3338,7 +3338,7 @@
     "arista-networks": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:20.739Z",
+      "checkedAt": "2026-12-17T08:31:55.187Z",
       "identifiers": {
         "ticker": "ANET",
         "cik": "0001596532"
@@ -3906,7 +3906,7 @@
     "arm": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:31:43.485Z",
+      "checkedAt": "2026-12-17T08:31:06.851Z",
       "identifiers": {
         "ticker": "ARM",
         "cik": "0001973239"
@@ -4468,13 +4468,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-09T14:58:14.778Z",
+      "metricsCheckedAt": "2026-12-17T08:31:06.851Z",
       "warnings": []
     },
     "ase-technology": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:14.531Z",
+      "checkedAt": "2026-12-17T08:31:45.877Z",
       "identifiers": {
         "ticker": "ASX",
         "cik": "0001122411"
@@ -4878,13 +4878,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-09T14:58:59.095Z",
+      "metricsCheckedAt": "2026-12-17T08:31:45.877Z",
       "warnings": []
     },
     "asml": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:31:55.799Z",
+      "checkedAt": "2026-12-17T08:31:32.828Z",
       "identifiers": {
         "ticker": "ASML",
         "cik": "0000937966"
@@ -5374,21 +5374,29 @@
     "broadcom": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:31:52.720Z",
+      "checkedAt": "2026-12-17T08:31:26.370Z",
       "identifiers": {
         "ticker": "AVGO",
         "cik": "0001730168"
       },
       "entityName": "Broadcom Inc.",
       "latestFiling": {
-        "form": "8-K",
-        "filedAt": "2026-12-09",
-        "reportDate": "2026-12-09",
-        "accessionNumber": "0001730168-26-000089",
-        "title": "8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+        "form": "10-K",
+        "filedAt": "2026-12-16",
+        "reportDate": "2026-11-01",
+        "accessionNumber": "0001730168-26-000094",
+        "title": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
       },
       "recentFilings": [
+        {
+          "form": "10-K",
+          "filedAt": "2026-12-16",
+          "reportDate": "2026-11-01",
+          "accessionNumber": "0001730168-26-000094",
+          "title": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+        },
         {
           "form": "8-K",
           "filedAt": "2026-12-09",
@@ -5444,66 +5452,58 @@
           "accessionNumber": "0001193125-26-266777",
           "title": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526266777/d152717d8k.htm"
-        },
-        {
-          "form": "10-Q",
-          "filedAt": "2026-06-09",
-          "reportDate": "2026-05-03",
-          "accessionNumber": "0001730168-26-000054",
-          "title": "10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000054/avgo-20260503.htm"
         }
       ],
       "metrics": {
         "revenue": {
           "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-          "value": 29591000000,
+          "value": 106531000000,
           "unit": "USD",
-          "periodStart": "2026-05-04",
-          "periodEnd": "2026-08-02",
-          "filedAt": "2026-09-10",
-          "form": "10-Q",
+          "periodStart": "2025-11-03",
+          "periodEnd": "2026-11-01",
+          "filedAt": "2026-12-16",
+          "form": "10-K",
           "fiscalYear": 2026,
-          "fiscalPeriod": "Q3",
+          "fiscalPeriod": "FY",
           "taxonomy": "us-gaap",
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
         },
         "assets": {
           "label": "Assets",
-          "value": 188148000000,
+          "value": 203203000000,
           "unit": "USD",
           "periodStart": null,
-          "periodEnd": "2026-08-02",
-          "filedAt": "2026-09-10",
-          "form": "10-Q",
+          "periodEnd": "2026-11-01",
+          "filedAt": "2026-12-16",
+          "form": "10-K",
           "fiscalYear": 2026,
-          "fiscalPeriod": "Q3",
+          "fiscalPeriod": "FY",
           "taxonomy": "us-gaap",
           "tag": "Assets"
         },
         "cash": {
           "label": "Cash and Cash Equivalents, at Carrying Value",
-          "value": 23975000000,
+          "value": 28624000000,
           "unit": "USD",
           "periodStart": null,
-          "periodEnd": "2026-08-02",
-          "filedAt": "2026-09-10",
-          "form": "10-Q",
+          "periodEnd": "2026-11-01",
+          "filedAt": "2026-12-16",
+          "form": "10-K",
           "fiscalYear": 2026,
-          "fiscalPeriod": "Q3",
+          "fiscalPeriod": "FY",
           "taxonomy": "us-gaap",
           "tag": "CashAndCashEquivalentsAtCarryingValue"
         },
         "capex": {
           "label": "Payments to Acquire Property, Plant, and Equipment",
-          "value": 1013000000,
+          "value": 1958000000,
           "unit": "USD",
           "periodStart": "2025-11-03",
-          "periodEnd": "2026-08-02",
-          "filedAt": "2026-09-10",
-          "form": "10-Q",
+          "periodEnd": "2026-11-01",
+          "filedAt": "2026-12-16",
+          "form": "10-K",
           "fiscalYear": 2026,
-          "fiscalPeriod": "Q3",
+          "fiscalPeriod": "FY",
           "taxonomy": "us-gaap",
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
         }
@@ -5512,71 +5512,84 @@
         "revenue": [
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 29591000000,
+            "value": 106531000000,
             "unit": "USD",
-            "periodStart": "2026-05-04",
-            "periodEnd": "2026-08-02",
-            "filedAt": "2026-09-10",
-            "form": "10-Q",
+            "periodStart": "2025-11-03",
+            "periodEnd": "2026-11-01",
+            "filedAt": "2026-12-16",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           },
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 15952000000,
+            "value": 63887000000,
             "unit": "USD",
-            "periodStart": "2025-05-05",
-            "periodEnd": "2025-08-03",
-            "filedAt": "2026-09-10",
-            "form": "10-Q",
+            "periodStart": "2024-11-04",
+            "periodEnd": "2025-11-02",
+            "filedAt": "2026-12-16",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           },
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 13072000000,
+            "value": 51574000000,
             "unit": "USD",
-            "periodStart": "2024-05-06",
-            "periodEnd": "2024-08-04",
-            "filedAt": "2025-09-10",
-            "form": "10-Q",
+            "periodStart": "2023-10-30",
+            "periodEnd": "2024-11-03",
+            "filedAt": "2026-12-16",
+            "form": "10-K",
+            "fiscalYear": 2026,
+            "fiscalPeriod": "FY",
+            "taxonomy": "us-gaap",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+          },
+          {
+            "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+            "value": 35819000000,
+            "unit": "USD",
+            "periodStart": "2022-10-31",
+            "periodEnd": "2023-10-29",
+            "filedAt": "2025-12-18",
+            "form": "10-K",
             "fiscalYear": 2025,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           },
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 8876000000,
+            "value": 33203000000,
             "unit": "USD",
-            "periodStart": "2023-05-01",
-            "periodEnd": "2023-07-30",
-            "filedAt": "2024-09-11",
-            "form": "10-Q",
+            "periodStart": "2021-11-01",
+            "periodEnd": "2022-10-30",
+            "filedAt": "2024-12-20",
+            "form": "10-K",
             "fiscalYear": 2024,
-            "fiscalPeriod": "Q3",
-            "taxonomy": "us-gaap",
-            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
-          },
-          {
-            "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 8464000000,
-            "unit": "USD",
-            "periodStart": "2022-05-02",
-            "periodEnd": "2022-07-31",
-            "filedAt": "2023-09-06",
-            "form": "10-Q",
-            "fiscalYear": 2023,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           }
         ],
         "assets": [
+          {
+            "label": "Assets",
+            "value": 203203000000,
+            "unit": "USD",
+            "periodStart": null,
+            "periodEnd": "2026-11-01",
+            "filedAt": "2026-12-16",
+            "form": "10-K",
+            "fiscalYear": 2026,
+            "fiscalPeriod": "FY",
+            "taxonomy": "us-gaap",
+            "tag": "Assets"
+          },
           {
             "label": "Assets",
             "value": 188148000000,
@@ -5622,10 +5635,10 @@
             "unit": "USD",
             "periodStart": null,
             "periodEnd": "2025-11-02",
-            "filedAt": "2026-09-10",
-            "form": "10-Q",
+            "filedAt": "2026-12-16",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "Assets"
           },
@@ -5667,22 +5680,22 @@
             "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "Assets"
-          },
-          {
-            "label": "Assets",
-            "value": 165645000000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2024-11-03",
-            "filedAt": "2025-12-18",
-            "form": "10-K",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "FY",
-            "taxonomy": "us-gaap",
-            "tag": "Assets"
           }
         ],
         "cash": [
+          {
+            "label": "Cash and Cash Equivalents, at Carrying Value",
+            "value": 28624000000,
+            "unit": "USD",
+            "periodStart": null,
+            "periodEnd": "2026-11-01",
+            "filedAt": "2026-12-16",
+            "form": "10-K",
+            "fiscalYear": 2026,
+            "fiscalPeriod": "FY",
+            "taxonomy": "us-gaap",
+            "tag": "CashAndCashEquivalentsAtCarryingValue"
+          },
           {
             "label": "Cash and Cash Equivalents, at Carrying Value",
             "value": 23975000000,
@@ -5728,10 +5741,10 @@
             "unit": "USD",
             "periodStart": null,
             "periodEnd": "2025-11-02",
-            "filedAt": "2026-09-10",
-            "form": "10-Q",
+            "filedAt": "2026-12-16",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "CashAndCashEquivalentsAtCarryingValue"
           },
@@ -5773,90 +5786,77 @@
             "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "CashAndCashEquivalentsAtCarryingValue"
-          },
-          {
-            "label": "Cash and Cash Equivalents, at Carrying Value",
-            "value": 9348000000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2024-11-03",
-            "filedAt": "2025-12-18",
-            "form": "10-K",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "FY",
-            "taxonomy": "us-gaap",
-            "tag": "CashAndCashEquivalentsAtCarryingValue"
           }
         ],
         "capex": [
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 1013000000,
+            "value": 1958000000,
             "unit": "USD",
             "periodStart": "2025-11-03",
-            "periodEnd": "2026-08-02",
-            "filedAt": "2026-09-10",
-            "form": "10-Q",
+            "periodEnd": "2026-11-01",
+            "filedAt": "2026-12-16",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 386000000,
+            "value": 623000000,
             "unit": "USD",
             "periodStart": "2024-11-04",
-            "periodEnd": "2025-08-03",
-            "filedAt": "2026-09-10",
-            "form": "10-Q",
+            "periodEnd": "2025-11-02",
+            "filedAt": "2026-12-16",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 426000000,
+            "value": 548000000,
             "unit": "USD",
             "periodStart": "2023-10-30",
-            "periodEnd": "2024-08-04",
-            "filedAt": "2025-09-10",
-            "form": "10-Q",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "Q3",
+            "periodEnd": "2024-11-03",
+            "filedAt": "2026-12-16",
+            "form": "10-K",
+            "fiscalYear": 2026,
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 347000000,
+            "value": 452000000,
             "unit": "USD",
             "periodStart": "2022-10-31",
-            "periodEnd": "2023-07-30",
-            "filedAt": "2024-09-11",
-            "form": "10-Q",
-            "fiscalYear": 2024,
-            "fiscalPeriod": "Q3",
+            "periodEnd": "2023-10-29",
+            "filedAt": "2025-12-18",
+            "form": "10-K",
+            "fiscalYear": 2025,
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 302000000,
+            "value": 424000000,
             "unit": "USD",
             "periodStart": "2021-11-01",
-            "periodEnd": "2022-07-31",
-            "filedAt": "2023-09-06",
-            "form": "10-Q",
-            "fiscalYear": 2023,
-            "fiscalPeriod": "Q3",
+            "periodEnd": "2022-10-30",
+            "filedAt": "2024-12-20",
+            "form": "10-K",
+            "fiscalYear": 2024,
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-10T16:56:04.053Z",
+      "metricsCheckedAt": "2026-12-17T08:31:26.370Z",
       "warnings": [
         "Ignored stale netIncome metric ending 2024-11-03"
       ]
@@ -5864,7 +5864,7 @@
     "cadence": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:31:40.455Z",
+      "checkedAt": "2026-12-17T08:31:05.796Z",
       "identifiers": {
         "ticker": "CDNS",
         "cik": "0000813672"
@@ -6432,7 +6432,7 @@
     "equinix": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:29.991Z",
+      "checkedAt": "2026-12-17T08:32:04.524Z",
       "identifiers": {
         "ticker": "EQIX",
         "cik": "0001101239"
@@ -6922,7 +6922,7 @@
     "jcet": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-16T13:31:39.549Z",
+      "checkedAt": "2026-12-17T08:31:02.682Z",
       "identifiers": {},
       "sourceUrl": "https://www.jcetglobal.com/",
       "latestFiling": null,
@@ -6936,7 +6936,7 @@
     "kla": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:02.119Z",
+      "checkedAt": "2026-12-17T08:31:36.574Z",
       "identifiers": {
         "ticker": "KLAC",
         "cik": "0000319201"
@@ -7504,7 +7504,7 @@
     "mediatek": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-16T13:31:39.549Z",
+      "checkedAt": "2026-12-17T08:31:02.682Z",
       "identifiers": {},
       "sourceUrl": "https://corp.mediatek.com/investor-relations",
       "latestFiling": null,
@@ -7518,7 +7518,7 @@
     "meta-platforms": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:42.337Z",
+      "checkedAt": "2026-12-17T08:32:16.931Z",
       "identifiers": {
         "ticker": "META",
         "cik": "0001326801"
@@ -8080,13 +8080,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-09T14:59:36.871Z",
+      "metricsCheckedAt": "2026-12-17T08:32:16.931Z",
       "warnings": []
     },
     "micron": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:12.356Z",
+      "checkedAt": "2026-12-17T08:31:42.916Z",
       "identifiers": {
         "ticker": "MU",
         "cik": "0000723125"
@@ -8654,7 +8654,7 @@
     "microsoft": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:33.278Z",
+      "checkedAt": "2026-12-17T08:32:07.608Z",
       "identifiers": {
         "ticker": "MSFT",
         "cik": "0000789019"
@@ -9222,7 +9222,7 @@
     "nvidia": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:31:46.368Z",
+      "checkedAt": "2026-12-17T08:31:13.547Z",
       "identifiers": {
         "ticker": "NVDA",
         "cik": "0001045810"
@@ -9712,7 +9712,7 @@
     "palantir": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:45.540Z",
+      "checkedAt": "2026-12-17T08:32:26.389Z",
       "identifiers": {
         "ticker": "PLTR",
         "cik": "0001321655"
@@ -10280,7 +10280,7 @@
     "salesforce": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:51.861Z",
+      "checkedAt": "2026-12-17T08:32:30.252Z",
       "identifiers": {
         "ticker": "CRM",
         "cik": "0001108524"
@@ -10887,7 +10887,7 @@
     "samsung-electronics": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-16T13:31:39.553Z",
+      "checkedAt": "2026-12-17T08:31:02.687Z",
       "identifiers": {
         "corpCode": "00126380"
       },
@@ -10902,7 +10902,7 @@
     "servicenow": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:54.807Z",
+      "checkedAt": "2026-12-17T08:32:33.218Z",
       "identifiers": {
         "ticker": "NOW",
         "cik": "0001373715"
@@ -11470,7 +11470,7 @@
     "sk-hynix": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-16T13:31:40.617Z",
+      "checkedAt": "2026-12-17T08:31:04.877Z",
       "identifiers": {
         "corpCode": "00164779"
       },
@@ -11485,7 +11485,7 @@
     "smic": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-16T13:31:39.549Z",
+      "checkedAt": "2026-12-17T08:31:02.682Z",
       "identifiers": {},
       "sourceUrl": "https://www.smics.com/en/site/company",
       "latestFiling": null,
@@ -11499,7 +11499,7 @@
     "supermicro": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:26.800Z",
+      "checkedAt": "2026-12-17T08:32:01.424Z",
       "identifiers": {
         "ticker": "SMCI",
         "cik": "0001375365"
@@ -12067,7 +12067,7 @@
     "synopsys": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:31:39.549Z",
+      "checkedAt": "2026-12-17T08:31:02.683Z",
       "identifiers": {
         "ticker": "SNPS",
         "cik": "0000883241"
@@ -12635,7 +12635,7 @@
     "tokyo-electron": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-16T13:31:39.549Z",
+      "checkedAt": "2026-12-17T08:31:02.682Z",
       "identifiers": {},
       "sourceUrl": "https://www.tel.com/ir/",
       "latestFiling": null,
@@ -12649,7 +12649,7 @@
     "tsmc": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:05.143Z",
+      "checkedAt": "2026-12-17T08:31:39.715Z",
       "identifiers": {
         "ticker": "TSM",
         "cik": "0001046179"
@@ -13007,7 +13007,7 @@
     "vertiv": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-16T13:32:23.804Z",
+      "checkedAt": "2026-12-17T08:31:58.300Z",
       "identifiers": {
         "ticker": "VRT",
         "cik": "0001674101"

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:23:50.505Z",
+  "generatedAt": "2026-12-19T07:59:16.267Z",
   "sources": {
     "secEdgar": {
       "status": "error",
       "provider": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/sec-api-documentation",
-      "startedAt": "2026-12-18T08:23:50.506Z",
-      "completedAt": "2026-12-18T08:24:02.335Z",
+      "startedAt": "2026-12-19T07:59:16.267Z",
+      "completedAt": "2026-12-19T07:59:28.998Z",
       "companyCount": 25,
       "completedCount": 0,
       "failedCount": 25,
@@ -20,14 +20,14 @@
       "status": "ok",
       "provider": "OpenDART",
       "url": "https://engopendart.fss.or.kr/",
-      "startedAt": "2026-12-18T08:23:50.509Z",
-      "completedAt": "2026-12-18T08:23:51.940Z",
+      "startedAt": "2026-12-19T07:59:16.271Z",
+      "completedAt": "2026-12-19T08:00:49.027Z",
       "companyCount": 2
     },
     "manual": {
       "status": "manual",
       "provider": "First-party IR",
-      "completedAt": "2026-12-18T08:23:50.505Z",
+      "completedAt": "2026-12-19T07:59:16.267Z",
       "companyCount": 4
     }
   },
@@ -602,7 +602,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "alphabet": {
       "status": "ok",
@@ -1148,7 +1148,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "amazon": {
       "status": "ok",
@@ -1641,7 +1641,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "amd": {
       "status": "ok",
@@ -2213,7 +2213,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "amkor": {
       "status": "ok",
@@ -2785,7 +2785,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "applied-materials": {
       "status": "ok",
@@ -3357,7 +3357,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "arista-networks": {
       "status": "ok",
@@ -3929,7 +3929,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "arm": {
       "status": "ok",
@@ -4501,7 +4501,7 @@
         "Latest refresh failed; preserved last good snapshot: HTTP 401 for https://r.jina.ai/https://data.sec.gov/submissions/CIK0001973239.json"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:23:58.364Z"
+      "lastAttemptAt": "2026-12-19T07:59:25.128Z"
     },
     "ase-technology": {
       "status": "ok",
@@ -4915,7 +4915,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "asml": {
       "status": "ok",
@@ -5409,7 +5409,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "broadcom": {
       "status": "ok",
@@ -5902,7 +5902,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "cadence": {
       "status": "ok",
@@ -6474,7 +6474,7 @@
         "Latest refresh failed; preserved last good snapshot: HTTP 401 for https://r.jina.ai/https://data.sec.gov/submissions/CIK0000813672.json"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:23:54.449Z"
+      "lastAttemptAt": "2026-12-19T07:59:21.227Z"
     },
     "equinix": {
       "status": "ok",
@@ -6967,12 +6967,12 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "jcet": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-18T08:23:50.505Z",
+      "checkedAt": "2026-12-19T07:59:16.267Z",
       "identifiers": {},
       "sourceUrl": "https://www.jcetglobal.com/",
       "latestFiling": null,
@@ -7553,12 +7553,12 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "mediatek": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-18T08:23:50.505Z",
+      "checkedAt": "2026-12-19T07:59:16.267Z",
       "identifiers": {},
       "sourceUrl": "https://corp.mediatek.com/investor-relations",
       "latestFiling": null,
@@ -8139,7 +8139,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "micron": {
       "status": "ok",
@@ -8711,7 +8711,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "microsoft": {
       "status": "ok",
@@ -9283,7 +9283,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "nvidia": {
       "status": "ok",
@@ -9776,7 +9776,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.334Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "palantir": {
       "status": "ok",
@@ -10348,7 +10348,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "salesforce": {
       "status": "ok",
@@ -10959,12 +10959,12 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "samsung-electronics": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-18T08:23:50.509Z",
+      "checkedAt": "2026-12-19T07:59:16.271Z",
       "identifiers": {
         "corpCode": "00126380"
       },
@@ -10973,7 +10973,7 @@
       "metrics": {},
       "metricHistory": {},
       "warnings": [
-        "filing is not defined"
+        "fetch failed"
       ]
     },
     "servicenow": {
@@ -11546,12 +11546,12 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "sk-hynix": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-18T08:23:51.567Z",
+      "checkedAt": "2026-12-19T08:00:02.665Z",
       "identifiers": {
         "corpCode": "00164779"
       },
@@ -11560,13 +11560,13 @@
       "metrics": {},
       "metricHistory": {},
       "warnings": [
-        "filing is not defined"
+        "fetch failed"
       ]
     },
     "smic": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-18T08:23:50.505Z",
+      "checkedAt": "2026-12-19T07:59:16.267Z",
       "identifiers": {},
       "sourceUrl": "https://www.smics.com/en/site/company",
       "latestFiling": null,
@@ -12147,7 +12147,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "synopsys": {
       "status": "ok",
@@ -12719,12 +12719,12 @@
         "Latest refresh failed; preserved last good snapshot: HTTP 401 for https://r.jina.ai/https://data.sec.gov/submissions/CIK0000883241.json"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:23:50.506Z"
+      "lastAttemptAt": "2026-12-19T07:59:16.267Z"
     },
     "tokyo-electron": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-18T08:23:50.505Z",
+      "checkedAt": "2026-12-19T07:59:16.267Z",
       "identifiers": {},
       "sourceUrl": "https://www.tel.com/ir/",
       "latestFiling": null,
@@ -13095,7 +13095,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     },
     "vertiv": {
       "status": "ok",
@@ -13706,7 +13706,7 @@
         "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
       ],
       "stale": true,
-      "lastAttemptAt": "2026-12-18T08:24:02.335Z"
+      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
     }
   }
 }

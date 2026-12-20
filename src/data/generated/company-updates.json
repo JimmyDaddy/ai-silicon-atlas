@@ -1,33 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T07:59:16.267Z",
+  "generatedAt": "2026-12-20T08:16:33.008Z",
   "sources": {
     "secEdgar": {
-      "status": "error",
+      "status": "ok",
       "provider": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/sec-api-documentation",
-      "startedAt": "2026-12-19T07:59:16.267Z",
-      "completedAt": "2026-12-19T07:59:28.998Z",
+      "startedAt": "2026-12-20T08:16:33.009Z",
+      "completedAt": "2026-12-20T08:19:24.734Z",
       "companyCount": 25,
-      "completedCount": 0,
-      "failedCount": 25,
+      "completedCount": 25,
+      "failedCount": 0,
       "identifierMode": "local-cik",
       "transport": "Jina Reader relay",
-      "relayUrl": "https://r.jina.ai",
-      "error": "SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
+      "relayUrl": "https://r.jina.ai"
     },
     "openDart": {
       "status": "ok",
       "provider": "OpenDART",
       "url": "https://engopendart.fss.or.kr/",
-      "startedAt": "2026-12-19T07:59:16.271Z",
-      "completedAt": "2026-12-19T08:00:49.027Z",
+      "startedAt": "2026-12-20T08:16:33.013Z",
+      "completedAt": "2026-12-20T08:16:35.129Z",
       "companyCount": 2
     },
     "manual": {
       "status": "manual",
       "provider": "First-party IR",
-      "completedAt": "2026-12-19T07:59:16.267Z",
+      "completedAt": "2026-12-20T08:16:33.008Z",
       "companyCount": 4
     }
   },
@@ -35,7 +34,7 @@
     "adobe": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:32:27.099Z",
+      "checkedAt": "2026-12-20T08:18:57.940Z",
       "identifiers": {
         "ticker": "ADBE",
         "cik": "0000796343"
@@ -597,17 +596,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-10T16:57:22.026Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:18:57.940Z",
+      "warnings": []
     },
     "alphabet": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:32:10.693Z",
+      "checkedAt": "2026-12-20T08:18:32.922Z",
       "identifiers": {
         "ticker": "GOOGL",
         "cik": "0001652044"
@@ -1143,17 +1138,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-10T16:57:02.722Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:18:32.922Z",
+      "warnings": []
     },
     "amazon": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:32:13.848Z",
+      "checkedAt": "2026-12-20T08:18:40.582Z",
       "identifiers": {
         "ticker": "AMZN",
         "cik": "0001018724"
@@ -1635,18 +1626,15 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-12T16:59:26.645Z",
+      "metricsCheckedAt": "2026-12-20T08:18:40.582Z",
       "warnings": [
-        "Ignored stale capex metric ending 2017-03-31",
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+        "Ignored stale capex metric ending 2017-03-31"
+      ]
     },
     "amd": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:15.827Z",
+      "checkedAt": "2026-12-20T08:17:01.410Z",
       "identifiers": {
         "ticker": "AMD",
         "cik": "0000002488"
@@ -2209,16 +2197,12 @@
         ]
       },
       "metricsCheckedAt": "2026-12-17T08:31:15.827Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "warnings": []
     },
     "amkor": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:54.545Z",
+      "checkedAt": "2026-12-20T08:17:46.488Z",
       "identifiers": {
         "ticker": "AMKR",
         "cik": "0001047127"
@@ -2780,17 +2764,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-10T16:56:32.146Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:17:46.488Z",
+      "warnings": []
     },
     "applied-materials": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:33.427Z",
+      "checkedAt": "2026-12-20T08:17:14.080Z",
       "identifiers": {
         "ticker": "AMAT",
         "cik": "0000006951"
@@ -3352,17 +3332,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-12T16:58:17.967Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:17:14.080Z",
+      "warnings": []
     },
     "arista-networks": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:55.187Z",
+      "checkedAt": "2026-12-20T08:17:57.837Z",
       "identifiers": {
         "ticker": "ANET",
         "cik": "0001596532"
@@ -3924,17 +3900,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-12T16:58:55.425Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:17:57.837Z",
+      "warnings": []
     },
     "arm": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:06.851Z",
+      "checkedAt": "2026-12-20T08:16:49.883Z",
       "identifiers": {
         "ticker": "ARM",
         "cik": "0001973239"
@@ -4497,16 +4469,12 @@
         ]
       },
       "metricsCheckedAt": "2026-12-17T08:31:06.851Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: HTTP 401 for https://r.jina.ai/https://data.sec.gov/submissions/CIK0001973239.json"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:25.128Z"
+      "warnings": []
     },
     "ase-technology": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:45.877Z",
+      "checkedAt": "2026-12-20T08:17:45.767Z",
       "identifiers": {
         "ticker": "ASX",
         "cik": "0001122411"
@@ -4911,16 +4879,12 @@
         ]
       },
       "metricsCheckedAt": "2026-12-17T08:31:45.877Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "warnings": []
     },
     "asml": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:32.828Z",
+      "checkedAt": "2026-12-20T08:17:05.343Z",
       "identifiers": {
         "ticker": "ASML",
         "cik": "0000937966"
@@ -5404,17 +5368,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-12T16:58:10.061Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:17:05.343Z",
+      "warnings": []
     },
     "broadcom": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:26.370Z",
+      "checkedAt": "2026-12-20T08:17:02.218Z",
       "identifiers": {
         "ticker": "AVGO",
         "cik": "0001730168"
@@ -5898,16 +5858,13 @@
       },
       "metricsCheckedAt": "2026-12-17T08:31:26.370Z",
       "warnings": [
-        "Ignored stale netIncome metric ending 2024-11-03",
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+        "Ignored stale netIncome metric ending 2024-11-03"
+      ]
     },
     "cadence": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:05.796Z",
+      "checkedAt": "2026-12-20T08:16:41.973Z",
       "identifiers": {
         "ticker": "CDNS",
         "cik": "0000813672"
@@ -6469,17 +6426,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-12T16:57:49.178Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: HTTP 401 for https://r.jina.ai/https://data.sec.gov/submissions/CIK0000813672.json"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:21.227Z"
+      "metricsCheckedAt": "2026-12-20T08:16:41.973Z",
+      "warnings": []
     },
     "equinix": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:32:04.524Z",
+      "checkedAt": "2026-12-20T08:18:20.061Z",
       "identifiers": {
         "ticker": "EQIX",
         "cik": "0001101239"
@@ -6963,16 +6916,13 @@
       },
       "metricsCheckedAt": "2026-12-15T21:46:16.158Z",
       "warnings": [
-        "Ignored stale capex metric ending 2018-09-30",
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+        "Ignored stale capex metric ending 2018-09-30"
+      ]
     },
     "jcet": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-19T07:59:16.267Z",
+      "checkedAt": "2026-12-20T08:16:33.008Z",
       "identifiers": {},
       "sourceUrl": "https://www.jcetglobal.com/",
       "latestFiling": null,
@@ -6986,7 +6936,7 @@
     "kla": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:36.574Z",
+      "checkedAt": "2026-12-20T08:17:21.747Z",
       "identifiers": {
         "ticker": "KLAC",
         "cik": "0000319201"
@@ -6994,13 +6944,21 @@
       "entityName": "KLA CORP",
       "latestFiling": {
         "form": "8-K",
-        "filedAt": "2026-11-06",
-        "reportDate": "2026-11-04",
-        "accessionNumber": "0001193125-26-451824",
+        "filedAt": "2026-12-18",
+        "reportDate": "2026-12-17",
+        "accessionNumber": "0001193125-26-501779",
         "title": "8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526451824/d76372d8k.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm"
       },
       "recentFilings": [
+        {
+          "form": "8-K",
+          "filedAt": "2026-12-18",
+          "reportDate": "2026-12-17",
+          "accessionNumber": "0001193125-26-501779",
+          "title": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm"
+        },
         {
           "form": "8-K",
           "filedAt": "2026-11-06",
@@ -7056,14 +7014,6 @@
           "accessionNumber": "0001193125-26-269375",
           "title": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526269375/d144278d8k.htm"
-        },
-        {
-          "form": "8-K",
-          "filedAt": "2026-05-07",
-          "reportDate": "2026-05-07",
-          "accessionNumber": "0001193125-26-212093",
-          "title": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526212093/d116682d8k.htm"
         }
       ],
       "metrics": {
@@ -7548,17 +7498,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-12T16:58:28.702Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:17:21.747Z",
+      "warnings": []
     },
     "mediatek": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-19T07:59:16.267Z",
+      "checkedAt": "2026-12-20T08:16:33.008Z",
       "identifiers": {},
       "sourceUrl": "https://corp.mediatek.com/investor-relations",
       "latestFiling": null,
@@ -7572,7 +7518,7 @@
     "meta-platforms": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:32:16.931Z",
+      "checkedAt": "2026-12-20T08:18:49.933Z",
       "identifiers": {
         "ticker": "META",
         "cik": "0001326801"
@@ -8135,30 +8081,42 @@
         ]
       },
       "metricsCheckedAt": "2026-12-17T08:32:16.931Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "warnings": []
     },
     "micron": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:42.916Z",
+      "checkedAt": "2026-12-20T08:17:37.086Z",
       "identifiers": {
         "ticker": "MU",
         "cik": "0000723125"
       },
       "entityName": "MICRON TECHNOLOGY INC",
       "latestFiling": {
-        "form": "8-K",
-        "filedAt": "2026-11-05",
-        "reportDate": "2026-11-02",
-        "accessionNumber": "0001104659-26-123389",
-        "title": "FORM 8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926123389/tm2629062d1_8k.htm"
+        "form": "10-Q",
+        "filedAt": "2026-12-18",
+        "reportDate": "2026-12-03",
+        "accessionNumber": "0000723125-26-000044",
+        "title": "10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
       },
       "recentFilings": [
+        {
+          "form": "10-Q",
+          "filedAt": "2026-12-18",
+          "reportDate": "2026-12-03",
+          "accessionNumber": "0000723125-26-000044",
+          "title": "10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+        },
+        {
+          "form": "8-K",
+          "filedAt": "2026-12-17",
+          "reportDate": "2026-12-17",
+          "accessionNumber": "0000723125-26-000042",
+          "title": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+        },
         {
           "form": "8-K",
           "filedAt": "2026-11-05",
@@ -8206,87 +8164,71 @@
           "accessionNumber": "0000723125-26-000013",
           "title": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000013/mu-20260624.htm"
-        },
-        {
-          "form": "8-K",
-          "filedAt": "2026-06-09",
-          "reportDate": "2026-06-09",
-          "accessionNumber": "0001104659-26-071845",
-          "title": "FORM 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926071845/tm2617112d1_8k.htm"
-        },
-        {
-          "form": "8-K",
-          "filedAt": "2026-04-01",
-          "reportDate": "2026-03-31",
-          "accessionNumber": "0001104659-26-038249",
-          "title": "FORM 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926038249/tm2610810d1_8k.htm"
         }
       ],
       "metrics": {
         "revenue": {
           "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-          "value": 133188000000,
+          "value": 63613000000,
           "unit": "USD",
-          "periodStart": "2025-08-29",
-          "periodEnd": "2026-09-03",
-          "filedAt": "2026-10-09",
-          "form": "10-K",
-          "fiscalYear": 2026,
-          "fiscalPeriod": "FY",
+          "periodStart": "2026-09-04",
+          "periodEnd": "2026-12-03",
+          "filedAt": "2026-12-18",
+          "form": "10-Q",
+          "fiscalYear": 2027,
+          "fiscalPeriod": "Q1",
           "taxonomy": "us-gaap",
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
         },
         "netIncome": {
           "label": "Net Income (Loss) Attributable to Parent",
-          "value": 84969000000,
+          "value": 47211000000,
           "unit": "USD",
-          "periodStart": "2025-08-29",
-          "periodEnd": "2026-09-03",
-          "filedAt": "2026-10-09",
-          "form": "10-K",
-          "fiscalYear": 2026,
-          "fiscalPeriod": "FY",
+          "periodStart": "2026-09-04",
+          "periodEnd": "2026-12-03",
+          "filedAt": "2026-12-18",
+          "form": "10-Q",
+          "fiscalYear": 2027,
+          "fiscalPeriod": "Q1",
           "taxonomy": "us-gaap",
           "tag": "NetIncomeLoss"
         },
         "assets": {
           "label": "Assets",
-          "value": 195888000000,
+          "value": 265285000000,
           "unit": "USD",
           "periodStart": null,
-          "periodEnd": "2026-09-03",
-          "filedAt": "2026-10-09",
-          "form": "10-K",
-          "fiscalYear": 2026,
-          "fiscalPeriod": "FY",
+          "periodEnd": "2026-12-03",
+          "filedAt": "2026-12-18",
+          "form": "10-Q",
+          "fiscalYear": 2027,
+          "fiscalPeriod": "Q1",
           "taxonomy": "us-gaap",
           "tag": "Assets"
         },
         "cash": {
           "label": "Cash and Cash Equivalents, at Carrying Value",
-          "value": 38364000000,
+          "value": 62493000000,
           "unit": "USD",
           "periodStart": null,
-          "periodEnd": "2026-09-03",
-          "filedAt": "2026-10-09",
-          "form": "10-K",
-          "fiscalYear": 2026,
-          "fiscalPeriod": "FY",
+          "periodEnd": "2026-12-03",
+          "filedAt": "2026-12-18",
+          "form": "10-Q",
+          "fiscalYear": 2027,
+          "fiscalPeriod": "Q1",
           "taxonomy": "us-gaap",
           "tag": "CashAndCashEquivalentsAtCarryingValue"
         },
         "capex": {
           "label": "Payments to Acquire Property, Plant, and Equipment",
-          "value": 30712000000,
+          "value": 13210000000,
           "unit": "USD",
-          "periodStart": "2025-08-29",
-          "periodEnd": "2026-09-03",
-          "filedAt": "2026-10-09",
-          "form": "10-K",
-          "fiscalYear": 2026,
-          "fiscalPeriod": "FY",
+          "periodStart": "2026-09-04",
+          "periodEnd": "2026-12-03",
+          "filedAt": "2026-12-18",
+          "form": "10-Q",
+          "fiscalYear": 2027,
+          "fiscalPeriod": "Q1",
           "taxonomy": "us-gaap",
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
         }
@@ -8295,66 +8237,66 @@
         "revenue": [
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 133188000000,
+            "value": 63613000000,
+            "unit": "USD",
+            "periodStart": "2026-09-04",
+            "periodEnd": "2026-12-03",
+            "filedAt": "2026-12-18",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q1",
+            "taxonomy": "us-gaap",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+          },
+          {
+            "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+            "value": 13643000000,
             "unit": "USD",
             "periodStart": "2025-08-29",
-            "periodEnd": "2026-09-03",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
-            "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "periodEnd": "2025-11-27",
+            "filedAt": "2026-12-18",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           },
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 37378000000,
+            "value": 8709000000,
             "unit": "USD",
             "periodStart": "2024-08-30",
-            "periodEnd": "2025-08-28",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
+            "periodEnd": "2024-11-28",
+            "filedAt": "2025-12-18",
+            "form": "10-Q",
             "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           },
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 25111000000,
+            "value": 4726000000,
             "unit": "USD",
             "periodStart": "2023-09-01",
-            "periodEnd": "2024-08-29",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
-            "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "periodEnd": "2023-11-30",
+            "filedAt": "2024-12-19",
+            "form": "10-Q",
+            "fiscalYear": 2025,
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           },
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 15540000000,
+            "value": 4085000000,
             "unit": "USD",
             "periodStart": "2022-09-02",
-            "periodEnd": "2023-08-31",
-            "filedAt": "2025-10-03",
-            "form": "10-K",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "FY",
-            "taxonomy": "us-gaap",
-            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
-          },
-          {
-            "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 30758000000,
-            "unit": "USD",
-            "periodStart": "2021-09-03",
-            "periodEnd": "2022-09-01",
-            "filedAt": "2024-10-04",
-            "form": "10-K",
+            "periodEnd": "2022-12-01",
+            "filedAt": "2023-12-21",
+            "form": "10-Q",
             "fiscalYear": 2024,
-            "fiscalPeriod": "FY",
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           }
@@ -8362,66 +8304,66 @@
         "netIncome": [
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 84969000000,
+            "value": 47211000000,
+            "unit": "USD",
+            "periodStart": "2026-09-04",
+            "periodEnd": "2026-12-03",
+            "filedAt": "2026-12-18",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q1",
+            "taxonomy": "us-gaap",
+            "tag": "NetIncomeLoss"
+          },
+          {
+            "label": "Net Income (Loss) Attributable to Parent",
+            "value": 5240000000,
             "unit": "USD",
             "periodStart": "2025-08-29",
-            "periodEnd": "2026-09-03",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
-            "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "periodEnd": "2025-11-27",
+            "filedAt": "2026-12-18",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           },
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 8539000000,
+            "value": 1870000000,
             "unit": "USD",
             "periodStart": "2024-08-30",
-            "periodEnd": "2025-08-28",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
+            "periodEnd": "2024-11-28",
+            "filedAt": "2025-12-18",
+            "form": "10-Q",
             "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           },
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 778000000,
+            "value": -1234000000,
             "unit": "USD",
             "periodStart": "2023-09-01",
-            "periodEnd": "2024-08-29",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
-            "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "periodEnd": "2023-11-30",
+            "filedAt": "2024-12-19",
+            "form": "10-Q",
+            "fiscalYear": 2025,
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           },
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": -5833000000,
+            "value": -195000000,
             "unit": "USD",
             "periodStart": "2022-09-02",
-            "periodEnd": "2023-08-31",
-            "filedAt": "2025-10-03",
-            "form": "10-K",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "FY",
-            "taxonomy": "us-gaap",
-            "tag": "NetIncomeLoss"
-          },
-          {
-            "label": "Net Income (Loss) Attributable to Parent",
-            "value": 8687000000,
-            "unit": "USD",
-            "periodStart": "2021-09-03",
-            "periodEnd": "2022-09-01",
-            "filedAt": "2024-10-04",
-            "form": "10-K",
+            "periodEnd": "2022-12-01",
+            "filedAt": "2023-12-21",
+            "form": "10-Q",
             "fiscalYear": 2024,
-            "fiscalPeriod": "FY",
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           }
@@ -8429,14 +8371,27 @@
         "assets": [
           {
             "label": "Assets",
+            "value": 265285000000,
+            "unit": "USD",
+            "periodStart": null,
+            "periodEnd": "2026-12-03",
+            "filedAt": "2026-12-18",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q1",
+            "taxonomy": "us-gaap",
+            "tag": "Assets"
+          },
+          {
+            "label": "Assets",
             "value": 195888000000,
             "unit": "USD",
             "periodStart": null,
             "periodEnd": "2026-09-03",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
-            "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "filedAt": "2026-12-18",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "Assets"
           },
@@ -8517,32 +8472,32 @@
             "fiscalPeriod": "Q2",
             "taxonomy": "us-gaap",
             "tag": "Assets"
-          },
-          {
-            "label": "Assets",
-            "value": 71461000000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2024-11-28",
-            "filedAt": "2024-12-19",
-            "form": "10-Q",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "Q1",
-            "taxonomy": "us-gaap",
-            "tag": "Assets"
           }
         ],
         "cash": [
+          {
+            "label": "Cash and Cash Equivalents, at Carrying Value",
+            "value": 62493000000,
+            "unit": "USD",
+            "periodStart": null,
+            "periodEnd": "2026-12-03",
+            "filedAt": "2026-12-18",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q1",
+            "taxonomy": "us-gaap",
+            "tag": "CashAndCashEquivalentsAtCarryingValue"
+          },
           {
             "label": "Cash and Cash Equivalents, at Carrying Value",
             "value": 38364000000,
             "unit": "USD",
             "periodStart": null,
             "periodEnd": "2026-09-03",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
-            "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "filedAt": "2026-12-18",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "CashAndCashEquivalentsAtCarryingValue"
           },
@@ -8623,100 +8578,83 @@
             "fiscalPeriod": "Q2",
             "taxonomy": "us-gaap",
             "tag": "CashAndCashEquivalentsAtCarryingValue"
-          },
-          {
-            "label": "Cash and Cash Equivalents, at Carrying Value",
-            "value": 6693000000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2024-11-28",
-            "filedAt": "2024-12-19",
-            "form": "10-Q",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "Q1",
-            "taxonomy": "us-gaap",
-            "tag": "CashAndCashEquivalentsAtCarryingValue"
           }
         ],
         "capex": [
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 30712000000,
+            "value": 13210000000,
+            "unit": "USD",
+            "periodStart": "2026-09-04",
+            "periodEnd": "2026-12-03",
+            "filedAt": "2026-12-18",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q1",
+            "taxonomy": "us-gaap",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
+          },
+          {
+            "label": "Payments to Acquire Property, Plant, and Equipment",
+            "value": 5389000000,
             "unit": "USD",
             "periodStart": "2025-08-29",
-            "periodEnd": "2026-09-03",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
-            "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "periodEnd": "2025-11-27",
+            "filedAt": "2026-12-18",
+            "form": "10-Q",
+            "fiscalYear": 2027,
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 15857000000,
+            "value": 3206000000,
             "unit": "USD",
             "periodStart": "2024-08-30",
-            "periodEnd": "2025-08-28",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
+            "periodEnd": "2024-11-28",
+            "filedAt": "2025-12-18",
+            "form": "10-Q",
             "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 8386000000,
+            "value": 1796000000,
             "unit": "USD",
             "periodStart": "2023-09-01",
-            "periodEnd": "2024-08-29",
-            "filedAt": "2026-10-09",
-            "form": "10-K",
-            "fiscalYear": 2026,
-            "fiscalPeriod": "FY",
+            "periodEnd": "2023-11-30",
+            "filedAt": "2024-12-19",
+            "form": "10-Q",
+            "fiscalYear": 2025,
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 7676000000,
+            "value": 2449000000,
             "unit": "USD",
             "periodStart": "2022-09-02",
-            "periodEnd": "2023-08-31",
-            "filedAt": "2025-10-03",
-            "form": "10-K",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "FY",
-            "taxonomy": "us-gaap",
-            "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
-          },
-          {
-            "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 12067000000,
-            "unit": "USD",
-            "periodStart": "2021-09-03",
-            "periodEnd": "2022-09-01",
-            "filedAt": "2024-10-04",
-            "form": "10-K",
+            "periodEnd": "2022-12-01",
+            "filedAt": "2023-12-21",
+            "form": "10-Q",
             "fiscalYear": 2024,
-            "fiscalPeriod": "FY",
+            "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-12T16:58:39.107Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:17:37.086Z",
+      "warnings": []
     },
     "microsoft": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:32:07.608Z",
+      "checkedAt": "2026-12-20T08:18:20.830Z",
       "identifiers": {
         "ticker": "MSFT",
         "cik": "0000789019"
@@ -9278,17 +9216,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-10T16:56:53.176Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:18:20.830Z",
+      "warnings": []
     },
     "nvidia": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:13.547Z",
+      "checkedAt": "2026-12-20T08:16:50.459Z",
       "identifiers": {
         "ticker": "NVDA",
         "cik": "0001045810"
@@ -9770,18 +9704,15 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-10T16:55:53.818Z",
+      "metricsCheckedAt": "2026-12-20T08:16:50.459Z",
       "warnings": [
-        "Ignored stale capex metric ending 2020-07-26",
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+        "Ignored stale capex metric ending 2020-07-26"
+      ]
     },
     "palantir": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:32:26.389Z",
+      "checkedAt": "2026-12-20T08:18:50.620Z",
       "identifiers": {
         "ticker": "PLTR",
         "cik": "0001321655"
@@ -10343,17 +10274,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-10T16:57:14.290Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:18:50.620Z",
+      "warnings": []
     },
     "salesforce": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:32:30.252Z",
+      "checkedAt": "2026-12-20T08:19:08.454Z",
       "identifiers": {
         "ticker": "CRM",
         "cik": "0001108524"
@@ -10954,17 +10881,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-11T18:18:34.371Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:19:08.454Z",
+      "warnings": []
     },
     "samsung-electronics": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-19T07:59:16.271Z",
+      "checkedAt": "2026-12-20T08:16:33.013Z",
       "identifiers": {
         "corpCode": "00126380"
       },
@@ -10973,13 +10896,13 @@
       "metrics": {},
       "metricHistory": {},
       "warnings": [
-        "fetch failed"
+        "filing is not defined"
       ]
     },
     "servicenow": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:32:33.218Z",
+      "checkedAt": "2026-12-20T08:19:17.986Z",
       "identifiers": {
         "ticker": "NOW",
         "cik": "0001373715"
@@ -11541,17 +11464,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-12T16:59:48.446Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:19:17.986Z",
+      "warnings": []
     },
     "sk-hynix": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-19T08:00:02.665Z",
+      "checkedAt": "2026-12-20T08:16:34.530Z",
       "identifiers": {
         "corpCode": "00164779"
       },
@@ -11560,13 +11479,13 @@
       "metrics": {},
       "metricHistory": {},
       "warnings": [
-        "fetch failed"
+        "filing is not defined"
       ]
     },
     "smic": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-19T07:59:16.267Z",
+      "checkedAt": "2026-12-20T08:16:33.008Z",
       "identifiers": {},
       "sourceUrl": "https://www.smics.com/en/site/company",
       "latestFiling": null,
@@ -11580,7 +11499,7 @@
     "supermicro": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:32:01.424Z",
+      "checkedAt": "2026-12-20T08:18:11.782Z",
       "identifiers": {
         "ticker": "SMCI",
         "cik": "0001375365"
@@ -12142,31 +12061,43 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-12T16:59:10.289Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:18:11.782Z",
+      "warnings": []
     },
     "synopsys": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:02.683Z",
+      "checkedAt": "2026-12-20T08:16:33.009Z",
       "identifiers": {
         "ticker": "SNPS",
         "cik": "0000883241"
       },
       "entityName": "SYNOPSYS INC",
       "latestFiling": {
-        "form": "8-K",
-        "filedAt": "2026-12-14",
-        "reportDate": "2026-12-09",
-        "accessionNumber": "0001193125-26-496038",
-        "title": "8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm"
+        "form": "10-K",
+        "filedAt": "2026-12-17",
+        "reportDate": "2026-10-31",
+        "accessionNumber": "0000883241-26-000027",
+        "title": "10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm"
       },
       "recentFilings": [
+        {
+          "form": "10-K",
+          "filedAt": "2026-12-17",
+          "reportDate": "2026-10-31",
+          "accessionNumber": "0000883241-26-000027",
+          "title": "10-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm"
+        },
+        {
+          "form": "8-K",
+          "filedAt": "2026-12-17",
+          "reportDate": "2026-12-16",
+          "accessionNumber": "0001193125-26-500401",
+          "title": "8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm"
+        },
         {
           "form": "8-K",
           "filedAt": "2026-12-14",
@@ -12214,87 +12145,71 @@
           "accessionNumber": "0001193125-26-345878",
           "title": "8-K",
           "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526345878/d148701d8k.htm"
-        },
-        {
-          "form": "10-Q",
-          "filedAt": "2026-05-27",
-          "reportDate": "2026-04-30",
-          "accessionNumber": "0000883241-26-000018",
-          "title": "10-Q",
-          "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000018/snps-20260430.htm"
-        },
-        {
-          "form": "8-K",
-          "filedAt": "2026-05-27",
-          "reportDate": "2026-05-26",
-          "accessionNumber": "0001193125-26-241920",
-          "title": "8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526241920/d96543d8k.htm"
         }
       ],
       "metrics": {
         "revenue": {
           "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-          "value": 2476822000,
+          "value": 9773958000,
           "unit": "USD",
-          "periodStart": "2026-05-01",
-          "periodEnd": "2026-07-31",
-          "filedAt": "2026-08-26",
-          "form": "10-Q",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "filedAt": "2026-12-17",
+          "form": "10-K",
           "fiscalYear": 2026,
-          "fiscalPeriod": "Q3",
+          "fiscalPeriod": "FY",
           "taxonomy": "us-gaap",
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
         },
         "netIncome": {
           "label": "Net Income (Loss) Attributable to Parent",
-          "value": 545800000,
+          "value": 789895000,
           "unit": "USD",
-          "periodStart": "2026-05-01",
-          "periodEnd": "2026-07-31",
-          "filedAt": "2026-08-26",
-          "form": "10-Q",
+          "periodStart": "2025-11-01",
+          "periodEnd": "2026-10-31",
+          "filedAt": "2026-12-17",
+          "form": "10-K",
           "fiscalYear": 2026,
-          "fiscalPeriod": "Q3",
+          "fiscalPeriod": "FY",
           "taxonomy": "us-gaap",
           "tag": "NetIncomeLoss"
         },
         "assets": {
           "label": "Assets",
-          "value": 47726263000,
+          "value": 48073866000,
           "unit": "USD",
           "periodStart": null,
-          "periodEnd": "2026-07-31",
-          "filedAt": "2026-08-26",
-          "form": "10-Q",
+          "periodEnd": "2026-10-31",
+          "filedAt": "2026-12-17",
+          "form": "10-K",
           "fiscalYear": 2026,
-          "fiscalPeriod": "Q3",
+          "fiscalPeriod": "FY",
           "taxonomy": "us-gaap",
           "tag": "Assets"
         },
         "cash": {
           "label": "Cash and Cash Equivalents, at Carrying Value",
-          "value": 3606286000,
+          "value": 3597909000,
           "unit": "USD",
           "periodStart": null,
-          "periodEnd": "2026-07-31",
-          "filedAt": "2026-08-26",
-          "form": "10-Q",
+          "periodEnd": "2026-10-31",
+          "filedAt": "2026-12-17",
+          "form": "10-K",
           "fiscalYear": 2026,
-          "fiscalPeriod": "Q3",
+          "fiscalPeriod": "FY",
           "taxonomy": "us-gaap",
           "tag": "CashAndCashEquivalentsAtCarryingValue"
         },
         "capex": {
           "label": "Payments to Acquire Property, Plant, and Equipment",
-          "value": 156089000,
+          "value": 257705000,
           "unit": "USD",
           "periodStart": "2025-11-01",
-          "periodEnd": "2026-07-31",
-          "filedAt": "2026-08-26",
-          "form": "10-Q",
+          "periodEnd": "2026-10-31",
+          "filedAt": "2026-12-17",
+          "form": "10-K",
           "fiscalYear": 2026,
-          "fiscalPeriod": "Q3",
+          "fiscalPeriod": "FY",
           "taxonomy": "us-gaap",
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
         }
@@ -12303,66 +12218,66 @@
         "revenue": [
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 2476822000,
+            "value": 9773958000,
             "unit": "USD",
-            "periodStart": "2026-05-01",
-            "periodEnd": "2026-07-31",
-            "filedAt": "2026-08-26",
-            "form": "10-Q",
+            "periodStart": "2025-11-01",
+            "periodEnd": "2026-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           },
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 1739737000,
+            "value": 7054178000,
             "unit": "USD",
-            "periodStart": "2025-05-01",
-            "periodEnd": "2025-07-31",
-            "filedAt": "2026-08-26",
-            "form": "10-Q",
+            "periodStart": "2024-11-01",
+            "periodEnd": "2025-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           },
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 1525749000,
+            "value": 6127436000,
             "unit": "USD",
-            "periodStart": "2024-05-01",
-            "periodEnd": "2024-07-31",
-            "filedAt": "2025-09-09",
-            "form": "10-Q",
+            "periodStart": "2023-11-01",
+            "periodEnd": "2024-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
+            "fiscalYear": 2026,
+            "fiscalPeriod": "FY",
+            "taxonomy": "us-gaap",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+          },
+          {
+            "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+            "value": 5318014000,
+            "unit": "USD",
+            "periodStart": "2022-11-01",
+            "periodEnd": "2023-10-31",
+            "filedAt": "2025-12-22",
+            "form": "10-K",
             "fiscalYear": 2025,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           },
           {
             "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 1354390000,
+            "value": 4615714000,
             "unit": "USD",
-            "periodStart": "2023-05-01",
-            "periodEnd": "2023-07-31",
-            "filedAt": "2024-08-23",
-            "form": "10-Q",
+            "periodStart": "2021-11-01",
+            "periodEnd": "2022-10-31",
+            "filedAt": "2024-12-19",
+            "form": "10-K",
             "fiscalYear": 2024,
-            "fiscalPeriod": "Q3",
-            "taxonomy": "us-gaap",
-            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
-          },
-          {
-            "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
-            "value": 1247766000,
-            "unit": "USD",
-            "periodStart": "2022-05-01",
-            "periodEnd": "2022-07-31",
-            "filedAt": "2023-08-18",
-            "form": "10-Q",
-            "fiscalYear": 2023,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
           }
@@ -12370,71 +12285,84 @@
         "netIncome": [
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 545800000,
+            "value": 789895000,
             "unit": "USD",
-            "periodStart": "2026-05-01",
-            "periodEnd": "2026-07-31",
-            "filedAt": "2026-08-26",
-            "form": "10-Q",
+            "periodStart": "2025-11-01",
+            "periodEnd": "2026-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           },
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 242509000,
+            "value": 1332220000,
             "unit": "USD",
-            "periodStart": "2025-05-01",
-            "periodEnd": "2025-07-31",
-            "filedAt": "2026-08-26",
-            "form": "10-Q",
+            "periodStart": "2024-11-01",
+            "periodEnd": "2025-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           },
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 408055000,
+            "value": 2263380000,
             "unit": "USD",
-            "periodStart": "2024-05-01",
-            "periodEnd": "2024-07-31",
-            "filedAt": "2025-09-09",
-            "form": "10-Q",
+            "periodStart": "2023-11-01",
+            "periodEnd": "2024-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
+            "fiscalYear": 2026,
+            "fiscalPeriod": "FY",
+            "taxonomy": "us-gaap",
+            "tag": "NetIncomeLoss"
+          },
+          {
+            "label": "Net Income (Loss) Attributable to Parent",
+            "value": 1229888000,
+            "unit": "USD",
+            "periodStart": "2022-11-01",
+            "periodEnd": "2023-10-31",
+            "filedAt": "2025-12-22",
+            "form": "10-K",
             "fiscalYear": 2025,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           },
           {
             "label": "Net Income (Loss) Attributable to Parent",
-            "value": 336252000,
+            "value": 984594000,
             "unit": "USD",
-            "periodStart": "2023-05-01",
-            "periodEnd": "2023-07-31",
-            "filedAt": "2024-08-23",
-            "form": "10-Q",
+            "periodStart": "2021-11-01",
+            "periodEnd": "2022-10-31",
+            "filedAt": "2024-12-19",
+            "form": "10-K",
             "fiscalYear": 2024,
-            "fiscalPeriod": "Q3",
-            "taxonomy": "us-gaap",
-            "tag": "NetIncomeLoss"
-          },
-          {
-            "label": "Net Income (Loss) Attributable to Parent",
-            "value": 222626000,
-            "unit": "USD",
-            "periodStart": "2022-05-01",
-            "periodEnd": "2022-07-31",
-            "filedAt": "2023-08-18",
-            "form": "10-Q",
-            "fiscalYear": 2023,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "NetIncomeLoss"
           }
         ],
         "assets": [
+          {
+            "label": "Assets",
+            "value": 48073866000,
+            "unit": "USD",
+            "periodStart": null,
+            "periodEnd": "2026-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
+            "fiscalYear": 2026,
+            "fiscalPeriod": "FY",
+            "taxonomy": "us-gaap",
+            "tag": "Assets"
+          },
           {
             "label": "Assets",
             "value": 47726263000,
@@ -12480,10 +12408,10 @@
             "unit": "USD",
             "periodStart": null,
             "periodEnd": "2025-10-31",
-            "filedAt": "2026-08-26",
-            "form": "10-Q",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "Assets"
           },
@@ -12525,22 +12453,22 @@
             "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "Assets"
-          },
-          {
-            "label": "Assets",
-            "value": 13073561000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2024-10-31",
-            "filedAt": "2025-12-22",
-            "form": "10-K",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "FY",
-            "taxonomy": "us-gaap",
-            "tag": "Assets"
           }
         ],
         "cash": [
+          {
+            "label": "Cash and Cash Equivalents, at Carrying Value",
+            "value": 3597909000,
+            "unit": "USD",
+            "periodStart": null,
+            "periodEnd": "2026-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
+            "fiscalYear": 2026,
+            "fiscalPeriod": "FY",
+            "taxonomy": "us-gaap",
+            "tag": "CashAndCashEquivalentsAtCarryingValue"
+          },
           {
             "label": "Cash and Cash Equivalents, at Carrying Value",
             "value": 3606286000,
@@ -12586,10 +12514,10 @@
             "unit": "USD",
             "periodStart": null,
             "periodEnd": "2025-10-31",
-            "filedAt": "2026-08-26",
-            "form": "10-Q",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "CashAndCashEquivalentsAtCarryingValue"
           },
@@ -12631,100 +12559,83 @@
             "fiscalPeriod": "Q1",
             "taxonomy": "us-gaap",
             "tag": "CashAndCashEquivalentsAtCarryingValue"
-          },
-          {
-            "label": "Cash and Cash Equivalents, at Carrying Value",
-            "value": 3896532000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2024-10-31",
-            "filedAt": "2025-12-22",
-            "form": "10-K",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "FY",
-            "taxonomy": "us-gaap",
-            "tag": "CashAndCashEquivalentsAtCarryingValue"
           }
         ],
         "capex": [
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 156089000,
+            "value": 257705000,
             "unit": "USD",
             "periodStart": "2025-11-01",
-            "periodEnd": "2026-07-31",
-            "filedAt": "2026-08-26",
-            "form": "10-Q",
+            "periodEnd": "2026-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 134908000,
+            "value": 169454000,
             "unit": "USD",
             "periodStart": "2024-11-01",
-            "periodEnd": "2025-07-31",
-            "filedAt": "2026-08-26",
-            "form": "10-Q",
+            "periodEnd": "2025-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
             "fiscalYear": 2026,
-            "fiscalPeriod": "Q3",
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 118772000,
+            "value": 139500000,
             "unit": "USD",
             "periodStart": "2023-11-01",
-            "periodEnd": "2024-07-31",
-            "filedAt": "2025-09-09",
-            "form": "10-Q",
-            "fiscalYear": 2025,
-            "fiscalPeriod": "Q3",
+            "periodEnd": "2024-10-31",
+            "filedAt": "2026-12-17",
+            "form": "10-K",
+            "fiscalYear": 2026,
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 136520000,
+            "value": 189618000,
             "unit": "USD",
             "periodStart": "2022-11-01",
-            "periodEnd": "2023-07-31",
-            "filedAt": "2024-08-23",
-            "form": "10-Q",
-            "fiscalYear": 2024,
-            "fiscalPeriod": "Q3",
+            "periodEnd": "2023-10-31",
+            "filedAt": "2025-12-22",
+            "form": "10-K",
+            "fiscalYear": 2025,
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           },
           {
             "label": "Payments to Acquire Property, Plant, and Equipment",
-            "value": 102934000,
+            "value": 136589000,
             "unit": "USD",
             "periodStart": "2021-11-01",
-            "periodEnd": "2022-07-31",
-            "filedAt": "2023-08-18",
-            "form": "10-Q",
-            "fiscalYear": 2023,
-            "fiscalPeriod": "Q3",
+            "periodEnd": "2022-10-31",
+            "filedAt": "2024-12-19",
+            "form": "10-K",
+            "fiscalYear": 2024,
+            "fiscalPeriod": "FY",
             "taxonomy": "us-gaap",
             "tag": "PaymentsToAcquirePropertyPlantAndEquipment"
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-15T21:45:22.017Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: HTTP 401 for https://r.jina.ai/https://data.sec.gov/submissions/CIK0000883241.json"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:16.267Z"
+      "metricsCheckedAt": "2026-12-20T08:16:33.009Z",
+      "warnings": []
     },
     "tokyo-electron": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-19T07:59:16.267Z",
+      "checkedAt": "2026-12-20T08:16:33.008Z",
       "identifiers": {},
       "sourceUrl": "https://www.tel.com/ir/",
       "latestFiling": null,
@@ -12738,7 +12649,7 @@
     "tsmc": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:39.715Z",
+      "checkedAt": "2026-12-20T08:17:32.254Z",
       "identifiers": {
         "ticker": "TSM",
         "cik": "0001046179"
@@ -12746,13 +12657,21 @@
       "entityName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "latestFiling": {
         "form": "6-K",
-        "filedAt": "2026-12-16",
-        "reportDate": "2026-12-16",
-        "accessionNumber": "0001046179-26-000876",
+        "filedAt": "2026-12-17",
+        "reportDate": "2026-12-17",
+        "accessionNumber": "0001046179-26-000878",
         "title": "6-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
       },
       "recentFilings": [
+        {
+          "form": "6-K",
+          "filedAt": "2026-12-17",
+          "reportDate": "2026-12-17",
+          "accessionNumber": "0001046179-26-000878",
+          "title": "6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+        },
         {
           "form": "6-K",
           "filedAt": "2026-12-16",
@@ -12808,14 +12727,6 @@
           "accessionNumber": "0001046179-26-000797",
           "title": "6-K",
           "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
-        },
-        {
-          "form": "6-K",
-          "filedAt": "2026-11-10",
-          "reportDate": "2026-10-31",
-          "accessionNumber": "0001046179-26-000796",
-          "title": "6-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000796/tsm-revenue20261110.htm"
         }
       ],
       "metrics": {
@@ -13090,17 +13001,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-16T13:32:05.143Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:17:32.254Z",
+      "warnings": []
     },
     "vertiv": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-17T08:31:58.300Z",
+      "checkedAt": "2026-12-20T08:18:05.333Z",
       "identifiers": {
         "ticker": "VRT",
         "cik": "0001674101"
@@ -13701,12 +13608,8 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-12T16:59:04.431Z",
-      "warnings": [
-        "Latest refresh failed; preserved last good snapshot: SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
-      ],
-      "stale": true,
-      "lastAttemptAt": "2026-12-19T07:59:28.998Z"
+      "metricsCheckedAt": "2026-12-20T08:18:05.333Z",
+      "warnings": []
     }
   }
 }

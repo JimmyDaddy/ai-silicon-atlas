@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T09:01:30.017Z",
+  "generatedAt": "2026-12-22T09:01:22.527Z",
   "sources": {
     "secEdgar": {
       "status": "ok",
       "provider": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/sec-api-documentation",
-      "startedAt": "2026-12-21T09:01:30.018Z",
-      "completedAt": "2026-12-21T09:02:45.521Z",
+      "startedAt": "2026-12-22T09:01:22.527Z",
+      "completedAt": "2026-12-22T09:02:38.046Z",
       "companyCount": 25,
       "completedCount": 25,
       "failedCount": 0,
@@ -19,14 +19,14 @@
       "status": "ok",
       "provider": "OpenDART",
       "url": "https://engopendart.fss.or.kr/",
-      "startedAt": "2026-12-21T09:01:30.022Z",
-      "completedAt": "2026-12-21T09:01:32.142Z",
+      "startedAt": "2026-12-22T09:01:22.531Z",
+      "completedAt": "2026-12-22T09:01:23.943Z",
       "companyCount": 2
     },
     "manual": {
       "status": "manual",
       "provider": "First-party IR",
-      "completedAt": "2026-12-21T09:01:30.017Z",
+      "completedAt": "2026-12-22T09:01:22.527Z",
       "companyCount": 4
     }
   },
@@ -34,7 +34,7 @@
     "adobe": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:36.479Z",
+      "checkedAt": "2026-12-22T09:02:28.543Z",
       "identifiers": {
         "ticker": "ADBE",
         "cik": "0000796343"
@@ -602,7 +602,7 @@
     "alphabet": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:23.889Z",
+      "checkedAt": "2026-12-22T09:02:16.430Z",
       "identifiers": {
         "ticker": "GOOGL",
         "cik": "0001652044"
@@ -1144,7 +1144,7 @@
     "amazon": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:26.975Z",
+      "checkedAt": "2026-12-22T09:02:19.322Z",
       "identifiers": {
         "ticker": "AMZN",
         "cik": "0001018724"
@@ -1634,7 +1634,7 @@
     "amd": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:01:40.468Z",
+      "checkedAt": "2026-12-22T09:01:32.986Z",
       "identifiers": {
         "ticker": "AMD",
         "cik": "0000002488"
@@ -2202,7 +2202,7 @@
     "amkor": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:05.184Z",
+      "checkedAt": "2026-12-22T09:01:58.110Z",
       "identifiers": {
         "ticker": "AMKR",
         "cik": "0001047127"
@@ -2770,7 +2770,7 @@
     "applied-materials": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:01:49.566Z",
+      "checkedAt": "2026-12-22T09:01:42.308Z",
       "identifiers": {
         "ticker": "AMAT",
         "cik": "0000006951"
@@ -3338,7 +3338,7 @@
     "arista-networks": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:08.269Z",
+      "checkedAt": "2026-12-22T09:02:00.666Z",
       "identifiers": {
         "ticker": "ANET",
         "cik": "0001596532"
@@ -3906,7 +3906,7 @@
     "arm": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:01:34.464Z",
+      "checkedAt": "2026-12-22T09:01:26.710Z",
       "identifiers": {
         "ticker": "ARM",
         "cik": "0001973239"
@@ -4474,7 +4474,7 @@
     "ase-technology": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:02.035Z",
+      "checkedAt": "2026-12-22T09:01:54.458Z",
       "identifiers": {
         "ticker": "ASX",
         "cik": "0001122411"
@@ -4884,7 +4884,7 @@
     "asml": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:01:46.686Z",
+      "checkedAt": "2026-12-22T09:01:39.071Z",
       "identifiers": {
         "ticker": "ASML",
         "cik": "0000937966"
@@ -5374,7 +5374,7 @@
     "broadcom": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:01:43.862Z",
+      "checkedAt": "2026-12-22T09:01:36.015Z",
       "identifiers": {
         "ticker": "AVGO",
         "cik": "0001730168"
@@ -5864,7 +5864,7 @@
     "cadence": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:01:31.259Z",
+      "checkedAt": "2026-12-22T09:01:23.646Z",
       "identifiers": {
         "ticker": "CDNS",
         "cik": "0000813672"
@@ -6432,7 +6432,7 @@
     "equinix": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:17.570Z",
+      "checkedAt": "2026-12-22T09:02:10.132Z",
       "identifiers": {
         "ticker": "EQIX",
         "cik": "0001101239"
@@ -6922,7 +6922,7 @@
     "jcet": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-21T09:01:30.017Z",
+      "checkedAt": "2026-12-22T09:01:22.527Z",
       "identifiers": {},
       "sourceUrl": "https://www.jcetglobal.com/",
       "latestFiling": null,
@@ -6936,7 +6936,7 @@
     "kla": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:01:52.916Z",
+      "checkedAt": "2026-12-22T09:01:45.144Z",
       "identifiers": {
         "ticker": "KLAC",
         "cik": "0000319201"
@@ -7504,7 +7504,7 @@
     "mediatek": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-21T09:01:30.017Z",
+      "checkedAt": "2026-12-22T09:01:22.527Z",
       "identifiers": {},
       "sourceUrl": "https://corp.mediatek.com/investor-relations",
       "latestFiling": null,
@@ -7518,7 +7518,7 @@
     "meta-platforms": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:30.060Z",
+      "checkedAt": "2026-12-22T09:02:22.542Z",
       "identifiers": {
         "ticker": "META",
         "cik": "0001326801"
@@ -8086,7 +8086,7 @@
     "micron": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:00.085Z",
+      "checkedAt": "2026-12-22T09:01:52.176Z",
       "identifiers": {
         "ticker": "MU",
         "cik": "0000723125"
@@ -8654,7 +8654,7 @@
     "microsoft": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:20.761Z",
+      "checkedAt": "2026-12-22T09:02:13.284Z",
       "identifiers": {
         "ticker": "MSFT",
         "cik": "0000789019"
@@ -9222,7 +9222,7 @@
     "nvidia": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:01:37.090Z",
+      "checkedAt": "2026-12-22T09:01:29.579Z",
       "identifiers": {
         "ticker": "NVDA",
         "cik": "0001045810"
@@ -9712,7 +9712,7 @@
     "palantir": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:33.161Z",
+      "checkedAt": "2026-12-22T09:02:25.738Z",
       "identifiers": {
         "ticker": "PLTR",
         "cik": "0001321655"
@@ -10280,7 +10280,7 @@
     "salesforce": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:39.379Z",
+      "checkedAt": "2026-12-22T09:02:31.758Z",
       "identifiers": {
         "ticker": "CRM",
         "cik": "0001108524"
@@ -10887,7 +10887,7 @@
     "samsung-electronics": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-21T09:01:30.022Z",
+      "checkedAt": "2026-12-22T09:01:22.531Z",
       "identifiers": {
         "corpCode": "00126380"
       },
@@ -10902,7 +10902,7 @@
     "servicenow": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:42.534Z",
+      "checkedAt": "2026-12-22T09:02:34.861Z",
       "identifiers": {
         "ticker": "NOW",
         "cik": "0001373715"
@@ -11470,7 +11470,7 @@
     "sk-hynix": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-21T09:01:31.535Z",
+      "checkedAt": "2026-12-22T09:01:23.552Z",
       "identifiers": {
         "corpCode": "00164779"
       },
@@ -11485,7 +11485,7 @@
     "smic": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-21T09:01:30.017Z",
+      "checkedAt": "2026-12-22T09:01:22.527Z",
       "identifiers": {},
       "sourceUrl": "https://www.smics.com/en/site/company",
       "latestFiling": null,
@@ -11499,7 +11499,7 @@
     "supermicro": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:14.740Z",
+      "checkedAt": "2026-12-22T09:02:06.875Z",
       "identifiers": {
         "ticker": "SMCI",
         "cik": "0001375365"
@@ -12067,7 +12067,7 @@
     "synopsys": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:01:30.018Z",
+      "checkedAt": "2026-12-22T09:01:22.527Z",
       "identifiers": {
         "ticker": "SNPS",
         "cik": "0000883241"
@@ -12635,7 +12635,7 @@
     "tokyo-electron": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-21T09:01:30.017Z",
+      "checkedAt": "2026-12-22T09:01:22.527Z",
       "identifiers": {},
       "sourceUrl": "https://www.tel.com/ir/",
       "latestFiling": null,
@@ -12649,7 +12649,7 @@
     "tsmc": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:01:56.056Z",
+      "checkedAt": "2026-12-22T09:01:48.341Z",
       "identifiers": {
         "ticker": "TSM",
         "cik": "0001046179"
@@ -13007,7 +13007,7 @@
     "vertiv": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-21T09:02:11.395Z",
+      "checkedAt": "2026-12-22T09:02:03.961Z",
       "identifiers": {
         "ticker": "VRT",
         "cik": "0001674101"

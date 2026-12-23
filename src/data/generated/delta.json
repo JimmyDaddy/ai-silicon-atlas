@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T09:03:16.788Z",
+  "generatedAt": "2026-12-23T08:53:24.391Z",
   "period": {
-    "from": "2026-12-21T09:03:19.178Z",
-    "to": "2026-12-22T09:03:16.788Z",
+    "from": "2026-12-22T09:03:16.788Z",
+    "to": "2026-12-23T08:53:24.391Z",
     "baseRef": "HEAD"
   },
   "summary": {
@@ -11,13 +11,17 @@
     "metricChanges": 0,
     "companyStatusChanges": 0,
     "companyAnalysisRefreshes": 0,
-    "newIntelligence": 0,
+    "newIntelligence": 1,
     "intelligenceAnalysisRefreshes": 0,
-    "totalChanges": 0
+    "totalChanges": 1
   },
   "affected": {
-    "stages": {},
-    "topics": {}
+    "stages": {
+      "ai-applications": 1
+    },
+    "topics": {
+      "企业应用与生产力": 1
+    }
   },
   "companies": {
     "filings": [],
@@ -26,7 +30,25 @@
     "analysis": []
   },
   "intelligence": {
-    "new": [],
+    "new": [
+      {
+        "id": "federal-reserve-working-papers-f2e7bc485220",
+        "publishedAt": "2026-12-22T18:34:00.000Z",
+        "source": "美国联邦储备委员会研究",
+        "sourceType": "央行研究",
+        "title": "IFDP Paper: The Information Value of Artificial Intelligence: Evidence from Firm Growth and Labor Allocation",
+        "summary": "Boyan Jovanovic and Sai Ma We develop an assignment model in which AI raises firm productivity through two channels: a novel information channel that provides better information for business decisions and a more conventional production channel that makes task execution more efficient. Empirically, we use earnings-call transcripts dated before ChatGPT's November 2022 release to measure each firm's predetermined exposu",
+        "topics": [
+          "企业应用与生产力"
+        ],
+        "relatedCompanies": [],
+        "relatedStages": [
+          "ai-applications"
+        ],
+        "analysisStatus": "error",
+        "sourceUrl": "https://www.federalreserve.gov/econres/ifdp/the-information-value-of-artificial-intelligence-evidence-from-firm-growth-and-labor-allocation.htm"
+      }
+    ],
     "analysisRefreshed": []
   }
 }

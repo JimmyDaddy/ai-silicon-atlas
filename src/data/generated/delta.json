@@ -1,54 +1,56 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T08:53:24.391Z",
+  "generatedAt": "2026-12-24T08:58:26.526Z",
   "period": {
-    "from": "2026-12-22T09:03:16.788Z",
-    "to": "2026-12-23T08:53:24.391Z",
+    "from": "2026-12-23T08:53:24.391Z",
+    "to": "2026-12-24T08:58:26.526Z",
     "baseRef": "HEAD"
   },
   "summary": {
-    "newFilings": 0,
+    "newFilings": 2,
     "metricChanges": 0,
     "companyStatusChanges": 0,
     "companyAnalysisRefreshes": 0,
-    "newIntelligence": 1,
+    "newIntelligence": 0,
     "intelligenceAnalysisRefreshes": 0,
-    "totalChanges": 1
+    "totalChanges": 2
   },
   "affected": {
     "stages": {
-      "ai-applications": 1
+      "eda-ip": 1,
+      "manufacturing": 1
     },
-    "topics": {
-      "企业应用与生产力": 1
-    }
+    "topics": {}
   },
   "companies": {
-    "filings": [],
+    "filings": [
+      {
+        "company": "arm",
+        "stage": "eda-ip",
+        "form": "6-K",
+        "filedAt": "2026-12-23",
+        "reportDate": "2026-12-23",
+        "accessionNumber": "0001973239-26-000161",
+        "title": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000161/arm-20261223.htm"
+      },
+      {
+        "company": "tsmc",
+        "stage": "manufacturing",
+        "form": "6-K",
+        "filedAt": "2026-12-23",
+        "reportDate": "2026-11-30",
+        "accessionNumber": "0001046179-26-000884",
+        "title": "6-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm"
+      }
+    ],
     "metrics": [],
     "statuses": [],
     "analysis": []
   },
   "intelligence": {
-    "new": [
-      {
-        "id": "federal-reserve-working-papers-f2e7bc485220",
-        "publishedAt": "2026-12-22T18:34:00.000Z",
-        "source": "美国联邦储备委员会研究",
-        "sourceType": "央行研究",
-        "title": "IFDP Paper: The Information Value of Artificial Intelligence: Evidence from Firm Growth and Labor Allocation",
-        "summary": "Boyan Jovanovic and Sai Ma We develop an assignment model in which AI raises firm productivity through two channels: a novel information channel that provides better information for business decisions and a more conventional production channel that makes task execution more efficient. Empirically, we use earnings-call transcripts dated before ChatGPT's November 2022 release to measure each firm's predetermined exposu",
-        "topics": [
-          "企业应用与生产力"
-        ],
-        "relatedCompanies": [],
-        "relatedStages": [
-          "ai-applications"
-        ],
-        "analysisStatus": "error",
-        "sourceUrl": "https://www.federalreserve.gov/econres/ifdp/the-information-value-of-artificial-intelligence-evidence-from-firm-growth-and-labor-allocation.htm"
-      }
-    ],
+    "new": [],
     "analysisRefreshed": []
   }
 }

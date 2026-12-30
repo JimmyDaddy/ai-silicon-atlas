@@ -1,26 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T09:43:45.304Z",
+  "generatedAt": "2026-12-30T09:27:37.453Z",
   "period": {
-    "from": "2026-12-28T09:55:28.945Z",
-    "to": "2026-12-29T09:43:45.304Z",
+    "from": "2026-12-29T09:43:45.304Z",
+    "to": "2026-12-30T09:27:37.453Z",
     "baseRef": "HEAD"
   },
   "summary": {
-    "newFilings": 0,
+    "newFilings": 1,
     "metricChanges": 0,
     "companyStatusChanges": 0,
     "companyAnalysisRefreshes": 0,
     "newIntelligence": 0,
     "intelligenceAnalysisRefreshes": 0,
-    "totalChanges": 0
+    "totalChanges": 1
   },
   "affected": {
-    "stages": {},
+    "stages": {
+      "models-platforms": 1
+    },
     "topics": {}
   },
   "companies": {
-    "filings": [],
+    "filings": [
+      {
+        "company": "alphabet",
+        "stage": "models-platforms",
+        "form": "8-K",
+        "filedAt": "2026-12-29",
+        "reportDate": "2026-12-24",
+        "accessionNumber": "0001652044-26-000091",
+        "title": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+      }
+    ],
     "metrics": [],
     "statuses": [],
     "analysis": []

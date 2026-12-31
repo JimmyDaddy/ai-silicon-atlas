@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:27:37.453Z",
+  "generatedAt": "2026-12-31T09:33:15.918Z",
   "overall": "degraded",
   "schedule": {
     "cadence": "daily",
@@ -10,7 +10,7 @@
   },
   "freshness": {
     "secEdgar": {
-      "lastSuccessfulAt": "2026-12-30T09:27:03.353Z",
+      "lastSuccessfulAt": "2026-12-31T09:32:38.675Z",
       "ageHours": 0.03,
       "warningAfterHours": 36,
       "criticalAfterHours": 72
@@ -26,7 +26,7 @@
     "fresh": 25,
     "stale": 0,
     "withLatestFiling": 25,
-    "withMetrics": 25
+    "withMetrics": 24
   },
   "companyAnalysis": {
     "statuses": {
@@ -52,7 +52,7 @@
     "secEdgar": {
       "provider": "SEC EDGAR",
       "status": "ok",
-      "completedAt": "2026-12-30T09:27:03.353Z",
+      "completedAt": "2026-12-31T09:32:38.675Z",
       "companyCount": 25,
       "completedCount": 25,
       "failedCount": 0,
@@ -63,7 +63,7 @@
     "openDart": {
       "provider": "OpenDART",
       "status": "ok",
-      "completedAt": "2026-12-30T09:25:39.023Z",
+      "completedAt": "2026-12-31T09:31:04.005Z",
       "companyCount": 2,
       "completedCount": null,
       "failedCount": null,
@@ -74,7 +74,7 @@
     "manual": {
       "provider": "First-party IR",
       "status": "manual",
-      "completedAt": "2026-12-30T09:25:37.034Z",
+      "completedAt": "2026-12-31T09:31:02.589Z",
       "companyCount": 4,
       "completedCount": null,
       "failedCount": null,

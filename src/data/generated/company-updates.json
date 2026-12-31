@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:25:37.034Z",
+  "generatedAt": "2026-12-31T09:31:02.589Z",
   "sources": {
     "secEdgar": {
       "status": "ok",
       "provider": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/sec-api-documentation",
-      "startedAt": "2026-12-30T09:25:37.035Z",
-      "completedAt": "2026-12-30T09:27:03.353Z",
+      "startedAt": "2026-12-31T09:31:02.590Z",
+      "completedAt": "2026-12-31T09:32:38.675Z",
       "companyCount": 25,
       "completedCount": 25,
       "failedCount": 0,
@@ -19,14 +19,14 @@
       "status": "ok",
       "provider": "OpenDART",
       "url": "https://engopendart.fss.or.kr/",
-      "startedAt": "2026-12-30T09:25:37.039Z",
-      "completedAt": "2026-12-30T09:25:39.023Z",
+      "startedAt": "2026-12-31T09:31:02.594Z",
+      "completedAt": "2026-12-31T09:31:04.005Z",
       "companyCount": 2
     },
     "manual": {
       "status": "manual",
       "provider": "First-party IR",
-      "completedAt": "2026-12-30T09:25:37.034Z",
+      "completedAt": "2026-12-31T09:31:02.589Z",
       "companyCount": 4
     }
   },
@@ -34,7 +34,7 @@
     "adobe": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:54.322Z",
+      "checkedAt": "2026-12-31T09:32:29.350Z",
       "identifiers": {
         "ticker": "ADBE",
         "cik": "0000796343"
@@ -602,7 +602,7 @@
     "alphabet": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:37.011Z",
+      "checkedAt": "2026-12-31T09:32:13.857Z",
       "identifiers": {
         "ticker": "GOOGL",
         "cik": "0001652044"
@@ -1144,7 +1144,7 @@
     "amazon": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:47.014Z",
+      "checkedAt": "2026-12-31T09:32:17.105Z",
       "identifiers": {
         "ticker": "AMZN",
         "cik": "0001018724"
@@ -1634,7 +1634,7 @@
     "amd": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:25:47.371Z",
+      "checkedAt": "2026-12-31T09:31:15.885Z",
       "identifiers": {
         "ticker": "AMD",
         "cik": "0000002488"
@@ -2196,13 +2196,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-24T08:56:26.906Z",
+      "metricsCheckedAt": "2026-12-31T09:31:15.885Z",
       "warnings": []
     },
     "amkor": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:12.069Z",
+      "checkedAt": "2026-12-31T09:31:56.815Z",
       "identifiers": {
         "ticker": "AMKR",
         "cik": "0001047127"
@@ -2770,7 +2770,7 @@
     "applied-materials": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:25:56.405Z",
+      "checkedAt": "2026-12-31T09:31:33.573Z",
       "identifiers": {
         "ticker": "AMAT",
         "cik": "0000006951"
@@ -3338,7 +3338,7 @@
     "arista-networks": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:15.081Z",
+      "checkedAt": "2026-12-31T09:31:58.441Z",
       "identifiers": {
         "ticker": "ANET",
         "cik": "0001596532"
@@ -3906,7 +3906,7 @@
     "arm": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:25:40.965Z",
+      "checkedAt": "2026-12-31T09:31:06.522Z",
       "identifiers": {
         "ticker": "ARM",
         "cik": "0001973239"
@@ -4468,13 +4468,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-24T08:56:17.428Z",
+      "metricsCheckedAt": "2026-12-31T09:31:06.522Z",
       "warnings": []
     },
     "ase-technology": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:08.878Z",
+      "checkedAt": "2026-12-31T09:31:49.031Z",
       "identifiers": {
         "ticker": "ASX",
         "cik": "0001122411"
@@ -4661,19 +4661,6 @@
             "fiscalPeriod": "FY",
             "taxonomy": "ifrs-full",
             "tag": "Revenue"
-          },
-          {
-            "label": null,
-            "value": 20547842000,
-            "unit": "USD",
-            "periodStart": "2021-01-01",
-            "periodEnd": "2021-12-31",
-            "filedAt": "2022-03-29",
-            "form": "20-F",
-            "fiscalYear": 2021,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "Revenue"
           }
         ],
         "netIncome": [
@@ -4725,19 +4712,6 @@
             "filedAt": "2023-04-10",
             "form": "20-F",
             "fiscalYear": 2022,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "ProfitLoss"
-          },
-          {
-            "label": null,
-            "value": 2244050000,
-            "unit": "USD",
-            "periodStart": "2021-01-01",
-            "periodEnd": "2021-12-31",
-            "filedAt": "2022-03-29",
-            "form": "20-F",
-            "fiscalYear": 2021,
             "fiscalPeriod": "FY",
             "taxonomy": "ifrs-full",
             "tag": "ProfitLoss"
@@ -4795,19 +4769,6 @@
             "fiscalPeriod": "FY",
             "taxonomy": "ifrs-full",
             "tag": "Assets"
-          },
-          {
-            "label": null,
-            "value": 24270582000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2021-12-31",
-            "filedAt": "2022-03-29",
-            "form": "20-F",
-            "fiscalYear": 2021,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "Assets"
           }
         ],
         "cash": [
@@ -4862,29 +4823,16 @@
             "fiscalPeriod": "FY",
             "taxonomy": "ifrs-full",
             "tag": "CashAndCashEquivalents"
-          },
-          {
-            "label": null,
-            "value": 2475540000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2021-12-31",
-            "filedAt": "2023-04-10",
-            "form": "20-F",
-            "fiscalYear": 2022,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "CashAndCashEquivalents"
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-24T08:57:01.233Z",
+      "metricsCheckedAt": "2026-12-31T09:31:49.031Z",
       "warnings": []
     },
     "asml": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:25:53.387Z",
+      "checkedAt": "2026-12-31T09:31:31.798Z",
       "identifiers": {
         "ticker": "ASML",
         "cik": "0000937966"
@@ -5374,7 +5322,7 @@
     "broadcom": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:25:50.259Z",
+      "checkedAt": "2026-12-31T09:31:26.609Z",
       "identifiers": {
         "ticker": "AVGO",
         "cik": "0001730168"
@@ -5856,7 +5804,7 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-24T08:56:37.889Z",
+      "metricsCheckedAt": "2026-12-31T09:31:26.609Z",
       "warnings": [
         "Ignored stale netIncome metric ending 2024-11-03"
       ]
@@ -5864,7 +5812,7 @@
     "cadence": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:25:38.141Z",
+      "checkedAt": "2026-12-31T09:31:03.510Z",
       "identifiers": {
         "ticker": "CDNS",
         "cik": "0000813672"
@@ -6432,7 +6380,7 @@
     "equinix": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:24.314Z",
+      "checkedAt": "2026-12-31T09:32:07.658Z",
       "identifiers": {
         "ticker": "EQIX",
         "cik": "0001101239"
@@ -6922,7 +6870,7 @@
     "jcet": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-30T09:25:37.034Z",
+      "checkedAt": "2026-12-31T09:31:02.589Z",
       "identifiers": {},
       "sourceUrl": "https://www.jcetglobal.com/",
       "latestFiling": null,
@@ -6936,7 +6884,7 @@
     "kla": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:25:59.579Z",
+      "checkedAt": "2026-12-31T09:31:36.706Z",
       "identifiers": {
         "ticker": "KLAC",
         "cik": "0000319201"
@@ -7504,7 +7452,7 @@
     "mediatek": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-30T09:25:37.034Z",
+      "checkedAt": "2026-12-31T09:31:02.589Z",
       "identifiers": {},
       "sourceUrl": "https://corp.mediatek.com/investor-relations",
       "latestFiling": null,
@@ -7518,7 +7466,7 @@
     "meta-platforms": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:47.784Z",
+      "checkedAt": "2026-12-31T09:32:20.109Z",
       "identifiers": {
         "ticker": "META",
         "cik": "0001326801"
@@ -8080,13 +8028,13 @@
           }
         ]
       },
-      "metricsCheckedAt": "2026-12-24T08:57:32.270Z",
+      "metricsCheckedAt": "2026-12-31T09:32:20.109Z",
       "warnings": []
     },
     "micron": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:05.902Z",
+      "checkedAt": "2026-12-31T09:31:47.001Z",
       "identifiers": {
         "ticker": "MU",
         "cik": "0000723125"
@@ -8654,7 +8602,7 @@
     "microsoft": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:36.254Z",
+      "checkedAt": "2026-12-31T09:32:10.833Z",
       "identifiers": {
         "ticker": "MSFT",
         "cik": "0000789019"
@@ -9222,7 +9170,7 @@
     "nvidia": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:25:43.893Z",
+      "checkedAt": "2026-12-31T09:31:13.063Z",
       "identifiers": {
         "ticker": "NVDA",
         "cik": "0001045810"
@@ -9712,7 +9660,7 @@
     "palantir": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:51.086Z",
+      "checkedAt": "2026-12-31T09:32:28.048Z",
       "identifiers": {
         "ticker": "PLTR",
         "cik": "0001321655"
@@ -10280,7 +10228,7 @@
     "salesforce": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:57.276Z",
+      "checkedAt": "2026-12-31T09:32:32.534Z",
       "identifiers": {
         "ticker": "CRM",
         "cik": "0001108524"
@@ -10887,7 +10835,7 @@
     "samsung-electronics": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-30T09:25:37.039Z",
+      "checkedAt": "2026-12-31T09:31:02.594Z",
       "identifiers": {
         "corpCode": "00126380"
       },
@@ -10902,7 +10850,7 @@
     "servicenow": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:27:00.504Z",
+      "checkedAt": "2026-12-31T09:32:35.652Z",
       "identifiers": {
         "ticker": "NOW",
         "cik": "0001373715"
@@ -11470,7 +11418,7 @@
     "sk-hynix": {
       "status": "error",
       "provider": "OpenDART",
-      "checkedAt": "2026-12-30T09:25:38.438Z",
+      "checkedAt": "2026-12-31T09:31:03.610Z",
       "identifiers": {
         "corpCode": "00164779"
       },
@@ -11485,7 +11433,7 @@
     "smic": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-30T09:25:37.034Z",
+      "checkedAt": "2026-12-31T09:31:02.589Z",
       "identifiers": {},
       "sourceUrl": "https://www.smics.com/en/site/company",
       "latestFiling": null,
@@ -11499,7 +11447,7 @@
     "supermicro": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:21.382Z",
+      "checkedAt": "2026-12-31T09:32:04.598Z",
       "identifiers": {
         "ticker": "SMCI",
         "cik": "0001375365"
@@ -12067,7 +12015,7 @@
     "synopsys": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:25:37.035Z",
+      "checkedAt": "2026-12-31T09:31:02.590Z",
       "identifiers": {
         "ticker": "SNPS",
         "cik": "0000883241"
@@ -12635,7 +12583,7 @@
     "tokyo-electron": {
       "status": "manual",
       "provider": "First-party IR",
-      "checkedAt": "2026-12-30T09:25:37.034Z",
+      "checkedAt": "2026-12-31T09:31:02.589Z",
       "identifiers": {},
       "sourceUrl": "https://www.tel.com/ir/",
       "latestFiling": null,
@@ -12649,7 +12597,7 @@
     "tsmc": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:02.937Z",
+      "checkedAt": "2026-12-31T09:31:39.955Z",
       "identifiers": {
         "ticker": "TSM",
         "cik": "0001046179"
@@ -12729,285 +12677,20 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm"
         }
       ],
-      "metrics": {
-        "revenue": {
-          "label": null,
-          "value": 88268000000,
-          "unit": "USD",
-          "periodStart": "2024-01-01",
-          "periodEnd": "2024-12-31",
-          "filedAt": "2025-04-17",
-          "form": "20-F",
-          "fiscalYear": 2024,
-          "fiscalPeriod": "FY",
-          "taxonomy": "ifrs-full",
-          "tag": "Revenue"
-        },
-        "netIncome": {
-          "label": null,
-          "value": 35301100000,
-          "unit": "USD",
-          "periodStart": "2024-01-01",
-          "periodEnd": "2024-12-31",
-          "filedAt": "2025-04-17",
-          "form": "20-F",
-          "fiscalYear": 2024,
-          "fiscalPeriod": "FY",
-          "taxonomy": "ifrs-full",
-          "tag": "ProfitLoss"
-        },
-        "assets": {
-          "label": null,
-          "value": 204079400000,
-          "unit": "USD",
-          "periodStart": null,
-          "periodEnd": "2024-12-31",
-          "filedAt": "2025-04-17",
-          "form": "20-F",
-          "fiscalYear": 2024,
-          "fiscalPeriod": "FY",
-          "taxonomy": "ifrs-full",
-          "tag": "Assets"
-        },
-        "cash": {
-          "label": null,
-          "value": 64886500000,
-          "unit": "USD",
-          "periodStart": null,
-          "periodEnd": "2024-12-31",
-          "filedAt": "2025-04-17",
-          "form": "20-F",
-          "fiscalYear": 2024,
-          "fiscalPeriod": "FY",
-          "taxonomy": "ifrs-full",
-          "tag": "CashAndCashEquivalents"
-        }
-      },
-      "metricHistory": {
-        "revenue": [
-          {
-            "label": null,
-            "value": 88268000000,
-            "unit": "USD",
-            "periodStart": "2024-01-01",
-            "periodEnd": "2024-12-31",
-            "filedAt": "2025-04-17",
-            "form": "20-F",
-            "fiscalYear": 2024,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "Revenue"
-          },
-          {
-            "label": null,
-            "value": 70598800000,
-            "unit": "USD",
-            "periodStart": "2023-01-01",
-            "periodEnd": "2023-12-31",
-            "filedAt": "2024-04-18",
-            "form": "20-F",
-            "fiscalYear": 2023,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "Revenue"
-          },
-          {
-            "label": null,
-            "value": 73670400000,
-            "unit": "USD",
-            "periodStart": "2022-01-01",
-            "periodEnd": "2022-12-31",
-            "filedAt": "2023-04-20",
-            "form": "20-F",
-            "fiscalYear": 2022,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "Revenue"
-          },
-          {
-            "label": null,
-            "value": 57224800000,
-            "unit": "USD",
-            "periodStart": "2021-01-01",
-            "periodEnd": "2021-12-31",
-            "filedAt": "2022-04-14",
-            "form": "20-F",
-            "fiscalYear": 2021,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "Revenue"
-          }
-        ],
-        "netIncome": [
-          {
-            "label": null,
-            "value": 35301100000,
-            "unit": "USD",
-            "periodStart": "2024-01-01",
-            "periodEnd": "2024-12-31",
-            "filedAt": "2025-04-17",
-            "form": "20-F",
-            "fiscalYear": 2024,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "ProfitLoss"
-          },
-          {
-            "label": null,
-            "value": 27793200000,
-            "unit": "USD",
-            "periodStart": "2023-01-01",
-            "periodEnd": "2023-12-31",
-            "filedAt": "2024-04-18",
-            "form": "20-F",
-            "fiscalYear": 2023,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "ProfitLoss"
-          },
-          {
-            "label": null,
-            "value": 32323300000,
-            "unit": "USD",
-            "periodStart": "2022-01-01",
-            "periodEnd": "2022-12-31",
-            "filedAt": "2023-04-20",
-            "form": "20-F",
-            "fiscalYear": 2022,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "ProfitLoss"
-          },
-          {
-            "label": null,
-            "value": 21372800000,
-            "unit": "USD",
-            "periodStart": "2021-01-01",
-            "periodEnd": "2021-12-31",
-            "filedAt": "2022-04-14",
-            "form": "20-F",
-            "fiscalYear": 2021,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "ProfitLoss"
-          }
-        ],
-        "assets": [
-          {
-            "label": null,
-            "value": 204079400000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2024-12-31",
-            "filedAt": "2025-04-17",
-            "form": "20-F",
-            "fiscalYear": 2024,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "Assets"
-          },
-          {
-            "label": null,
-            "value": 180672700000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2023-12-31",
-            "filedAt": "2024-04-18",
-            "form": "20-F",
-            "fiscalYear": 2023,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "Assets"
-          },
-          {
-            "label": null,
-            "value": 161550900000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2022-12-31",
-            "filedAt": "2023-04-20",
-            "form": "20-F",
-            "fiscalYear": 2022,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "Assets"
-          },
-          {
-            "label": null,
-            "value": 134293500000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2021-12-31",
-            "filedAt": "2022-04-14",
-            "form": "20-F",
-            "fiscalYear": 2021,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "Assets"
-          }
-        ],
-        "cash": [
-          {
-            "label": null,
-            "value": 64886500000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2024-12-31",
-            "filedAt": "2025-04-17",
-            "form": "20-F",
-            "fiscalYear": 2024,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "CashAndCashEquivalents"
-          },
-          {
-            "label": null,
-            "value": 44691300000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2023-12-31",
-            "filedAt": "2025-04-17",
-            "form": "20-F",
-            "fiscalYear": 2024,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "CashAndCashEquivalents"
-          },
-          {
-            "label": null,
-            "value": 43854200000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2022-12-31",
-            "filedAt": "2024-04-18",
-            "form": "20-F",
-            "fiscalYear": 2023,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "CashAndCashEquivalents"
-          },
-          {
-            "label": null,
-            "value": 34656400000,
-            "unit": "USD",
-            "periodStart": null,
-            "periodEnd": "2021-12-31",
-            "filedAt": "2023-04-20",
-            "form": "20-F",
-            "fiscalYear": 2022,
-            "fiscalPeriod": "FY",
-            "taxonomy": "ifrs-full",
-            "tag": "CashAndCashEquivalents"
-          }
-        ]
-      },
-      "metricsCheckedAt": "2026-12-24T08:56:52.012Z",
-      "warnings": []
+      "metrics": {},
+      "metricHistory": {},
+      "metricsCheckedAt": "2026-12-31T09:31:39.955Z",
+      "warnings": [
+        "Ignored stale revenue metric ending 2024-12-31",
+        "Ignored stale netIncome metric ending 2024-12-31",
+        "Ignored stale assets metric ending 2024-12-31",
+        "Ignored stale cash metric ending 2024-12-31"
+      ]
     },
     "vertiv": {
       "status": "ok",
       "provider": "SEC EDGAR",
-      "checkedAt": "2026-12-30T09:26:18.094Z",
+      "checkedAt": "2026-12-31T09:32:01.884Z",
       "identifiers": {
         "ticker": "VRT",
         "cik": "0001674101"

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T09:54:14.880Z",
-  "overall": "degraded",
+  "generatedAt": "2027-01-02T09:16:33.407Z",
+  "overall": "critical",
   "schedule": {
     "cadence": "daily",
     "cronUtc": "17 2 * * *",
@@ -10,8 +10,8 @@
   },
   "freshness": {
     "secEdgar": {
-      "lastSuccessfulAt": "2027-01-01T09:53:40.467Z",
-      "ageHours": 0.03,
+      "lastSuccessfulAt": "2027-01-02T09:15:54.926Z",
+      "ageHours": 0.04,
       "warningAfterHours": 36,
       "criticalAfterHours": 72
     }
@@ -23,8 +23,8 @@
       "manual": 4,
       "error": 2
     },
-    "fresh": 24,
-    "stale": 1,
+    "fresh": 0,
+    "stale": 25,
     "withLatestFiling": 25,
     "withMetrics": 24
   },
@@ -51,19 +51,19 @@
   "providers": {
     "secEdgar": {
       "provider": "SEC EDGAR",
-      "status": "degraded",
-      "completedAt": "2027-01-01T09:53:40.467Z",
+      "status": "error",
+      "completedAt": "2027-01-02T09:15:54.926Z",
       "companyCount": 25,
-      "completedCount": 24,
-      "failedCount": 1,
-      "error": null,
+      "completedCount": 0,
+      "failedCount": 25,
+      "error": "SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot",
       "transport": "Jina Reader relay",
       "relayUrl": "https://r.jina.ai"
     },
     "openDart": {
       "provider": "OpenDART",
       "status": "ok",
-      "completedAt": "2027-01-01T09:52:27.153Z",
+      "completedAt": "2027-01-02T09:15:44.373Z",
       "companyCount": 2,
       "completedCount": null,
       "failedCount": null,
@@ -74,7 +74,7 @@
     "manual": {
       "provider": "First-party IR",
       "status": "manual",
-      "completedAt": "2027-01-01T09:52:25.160Z",
+      "completedAt": "2027-01-02T09:15:42.780Z",
       "companyCount": 4,
       "completedCount": null,
       "failedCount": null,
@@ -85,15 +85,15 @@
   },
   "issues": [
     {
-      "severity": "warning",
-      "code": "sec-provider-degraded",
-      "title": "SEC EDGAR 部分公司更新失败",
-      "detail": "1 家公司未完成本轮同步。"
+      "severity": "critical",
+      "code": "sec-provider-down",
+      "title": "SEC EDGAR 本轮整体不可用",
+      "detail": "SEC relay circuit opened after three consecutive failures; remaining companies kept their last good snapshot"
     },
     {
-      "severity": "warning",
+      "severity": "critical",
       "code": "stale-company-snapshots",
-      "title": "1 家公司正在使用上一版快照",
+      "title": "25 家公司正在使用上一版快照",
       "detail": "最近一次主动抓取失败；当前仍保留最后成功数据。"
     },
     {
